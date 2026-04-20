@@ -1,5 +1,1529 @@
 [
   {
+    "match_id": "1-405f90a0-2280-4a61-b2c8-8451df3efd7b",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "pma",
+        "faction_id": "e0be761b-40e0-4887-b6d9-597dd9792496",
+        "leader": "d2935c4c-f301-42ec-9061-4ce857611235",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "d2935c4c-f301-42ec-9061-4ce857611235",
+            "nickname": "pm-a",
+            "avatar": "https://distribution.faceit-cdn.net/images/55bde36a-fdea-4320-9a5d-10eee79eba8a.jpg",
+            "membership": "premium",
+            "game_player_id": "76561197993369444",
+            "game_player_name": "maik.schue",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d2f67b2c-2f40-482f-a64a-03d0bd8d5ee8",
+            "nickname": "toxaxab",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198128281239",
+            "game_player_name": "sapiest",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "083c3c48-dccf-4278-8d38-3e255ceec6c2",
+            "nickname": "ALIJON17",
+            "avatar": "https://distribution.faceit-cdn.net/images/bb2efb38-37b6-4cf7-8d06-8e397a6be9c1.jpg",
+            "membership": "free",
+            "game_player_id": "76561199010066557",
+            "game_player_name": "AL1JON",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a9f47fdb-4e9d-4175-9781-487ca5a14aa0",
+            "nickname": "jeckstrelkov",
+            "avatar": "",
+            "membership": "premium",
+            "game_player_id": "76561198064501318",
+            "game_player_name": "jehbka3",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "cd550d8e-c7bd-4263-8b73-74940de78dc1",
+            "nickname": "cheshu",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199036050341",
+            "game_player_name": "ushu",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_pm-a",
+        "type": ""
+      },
+      "faction2": {
+        "internal_team_id": "tikivitus",
+        "faction_id": "72fee284-5917-40da-8ec6-bd953b535fd8",
+        "leader": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+        "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+        "roster": [
+          {
+            "player_id": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+            "nickname": "tikivitus",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198263820201",
+            "game_player_name": "TIKI VITUS",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "be89781c-e3ff-4fee-9a58-60fe0e66c543",
+            "nickname": "GGuf",
+            "avatar": "https://distribution.faceit-cdn.net/images/0abccbb8-e14b-4527-9ac8-3e4a97787467.jpg",
+            "membership": "free",
+            "game_player_id": "76561199216697034",
+            "game_player_name": "GUF",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "9c238068-6dcb-48b7-8098-a9e1e1c3c801",
+            "nickname": "mo4aeja",
+            "avatar": "https://distribution.faceit-cdn.net/images/da81b96d-89bb-47f0-a61c-59182c081091.jpg",
+            "membership": "free",
+            "game_player_id": "76561198152942451",
+            "game_player_name": "ׅ",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "11fe9f28-f4a7-4d31-b475-f582dfc69c54",
+            "nickname": "stepancar",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199145789507",
+            "game_player_name": "Hook",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "b3ea876b-8b7c-4c76-845b-d99698517621",
+            "nickname": "tartart",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198256135079",
+            "game_player_name": "Дядю ⛴",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_tikivitus",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "pick": ["Singapore"],
+        "entities": [
+          {
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore",
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212"
+          }
+        ]
+      },
+      "map": {
+        "entities": [
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2",
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg"
+          },
+          {
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg"
+          },
+          {
+            "name": "Nuke",
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg"
+          },
+          {
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass"
+          },
+          {
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno",
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg"
+          },
+          {
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis"
+          }
+        ],
+        "pick": ["de_dust2"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776580369,
+    "started_at": 1776580542,
+    "finished_at": 1776582925,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-405f90a0-2280-4a61-b2c8-8451df3efd7b-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-405f90a0-2280-4a61-b2c8-8451df3efd7b",
+    "best_of": 1,
+    "results": {
+      "winner": "faction2",
+      "score": {
+        "faction2": 13,
+        "faction1": 11
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction2",
+        "factions": {
+          "faction2": {
+            "score": 13
+          },
+          "faction1": {
+            "score": 11
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-405f90a0-2280-4a61-b2c8-8451df3efd7b",
+    "instances": [
+      {
+        "id": "1-405f90a0-2280-4a61-b2c8-8451df3efd7b-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-405f90a0-2280-4a61-b2c8-8451df3efd7b-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-461127fc-fcb5-4ff2-840e-3932075ca05f",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "top6",
+        "faction_id": "d2c56aa5-7194-4b16-971a-3892993d7399",
+        "leader": "d7266322-84f3-4975-901d-e2784341cac8",
+        "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+        "roster": [
+          {
+            "player_id": "d7266322-84f3-4975-901d-e2784341cac8",
+            "nickname": "T0PSHESTbBY",
+            "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+            "membership": "free",
+            "game_player_id": "76561199413946032",
+            "game_player_name": "ubudnytiy",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d54961e6-2574-4157-8f8e-d5fb8b687d26",
+            "nickname": "VOVILAvPRIME",
+            "avatar": "https://distribution.faceit-cdn.net/images/78308665-85c3-4ab5-a027-cb5c2ccfddbe.jpg",
+            "membership": "free",
+            "game_player_id": "76561198014311512",
+            "game_player_name": "VOVILA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a749f2ef-b638-41ac-aa4f-906a390f6ba1",
+            "nickname": "mrkama",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198122004594",
+            "game_player_name": "kama",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a93329be-2481-4d4c-8e6f-098f5da8541d",
+            "nickname": "DeeVall",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a93329be-2481-4d4c-8e6f-098f5da8541d_1550959859420.jpg",
+            "membership": "free",
+            "game_player_id": "76561198286999076",
+            "game_player_name": "DeeVall xD",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "764302e7-2a1c-4640-84b8-11994035a81f",
+            "nickname": "notRxdV-",
+            "avatar": "https://distribution.faceit-cdn.net/images/f34b18d7-7379-4a0c-872d-754be51c1212.jpg",
+            "membership": "super_match_token",
+            "game_player_id": "76561198192159937",
+            "game_player_name": "RedNamedKIX",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_notRxdV-",
+        "type": ""
+      },
+      "faction2": {
+        "internal_team_id": "maxim",
+        "faction_id": "80dd0ca7-a802-4e5a-9711-baf52583d989",
+        "leader": "7eddbff9-7ad9-4338-917c-202486757f42",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+            "nickname": "maximkJN",
+            "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198027759317",
+            "game_player_name": "maximkjn",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+            "nickname": "BARADA14",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199557968400",
+            "game_player_name": "PEDALbKA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+            "nickname": "Averi7S",
+            "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+            "membership": "free",
+            "game_player_id": "76561199559167277",
+            "game_player_name": "Averi7S",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+            "nickname": "mable",
+            "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199586536627",
+            "game_player_name": "Mable",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+            "nickname": "x1deee",
+            "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+            "membership": "premium",
+            "game_player_id": "76561199184158492",
+            "game_player_name": "۞ lucker❤",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_maximkJN",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "name": "Singapore",
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg"
+          },
+          {
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient",
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno",
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg"
+          },
+          {
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis"
+          }
+        ],
+        "pick": ["de_dust2"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776580383,
+    "started_at": 1776580548,
+    "finished_at": 1776582600,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-461127fc-fcb5-4ff2-840e-3932075ca05f-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-461127fc-fcb5-4ff2-840e-3932075ca05f",
+    "best_of": 1,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction1": 13,
+        "faction2": 10
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 10
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-461127fc-fcb5-4ff2-840e-3932075ca05f",
+    "instances": [
+      {
+        "id": "1-461127fc-fcb5-4ff2-840e-3932075ca05f-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-461127fc-fcb5-4ff2-840e-3932075ca05f-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-70f61854-e102-4c49-802e-87fba9ecdd9b",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "pma",
+        "faction_id": "e0be761b-40e0-4887-b6d9-597dd9792496",
+        "leader": "d2935c4c-f301-42ec-9061-4ce857611235",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "d2935c4c-f301-42ec-9061-4ce857611235",
+            "nickname": "pm-a",
+            "avatar": "https://distribution.faceit-cdn.net/images/55bde36a-fdea-4320-9a5d-10eee79eba8a.jpg",
+            "membership": "premium",
+            "game_player_id": "76561197993369444",
+            "game_player_name": "maik.schue",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d2f67b2c-2f40-482f-a64a-03d0bd8d5ee8",
+            "nickname": "toxaxab",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198128281239",
+            "game_player_name": "sapiest",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "083c3c48-dccf-4278-8d38-3e255ceec6c2",
+            "nickname": "ALIJON17",
+            "avatar": "https://distribution.faceit-cdn.net/images/bb2efb38-37b6-4cf7-8d06-8e397a6be9c1.jpg",
+            "membership": "free",
+            "game_player_id": "76561199010066557",
+            "game_player_name": "AL1JON",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a9f47fdb-4e9d-4175-9781-487ca5a14aa0",
+            "nickname": "jeckstrelkov",
+            "avatar": "",
+            "membership": "premium",
+            "game_player_id": "76561198064501318",
+            "game_player_name": "jehbka3",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "cd550d8e-c7bd-4263-8b73-74940de78dc1",
+            "nickname": "cheshu",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199036050341",
+            "game_player_name": "ushu",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_pm-a",
+        "type": ""
+      },
+      "faction2": {
+        "internal_team_id": "top6",
+        "faction_id": "d2c56aa5-7194-4b16-971a-3892993d7399",
+        "leader": "d7266322-84f3-4975-901d-e2784341cac8",
+        "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+        "roster": [
+          {
+            "player_id": "d7266322-84f3-4975-901d-e2784341cac8",
+            "nickname": "T0PSHESTbBY",
+            "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+            "membership": "free",
+            "game_player_id": "76561199413946032",
+            "game_player_name": "ubudnytiy",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d54961e6-2574-4157-8f8e-d5fb8b687d26",
+            "nickname": "VOVILAvPRIME",
+            "avatar": "https://distribution.faceit-cdn.net/images/78308665-85c3-4ab5-a027-cb5c2ccfddbe.jpg",
+            "membership": "free",
+            "game_player_id": "76561198014311512",
+            "game_player_name": "VOVILA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a749f2ef-b638-41ac-aa4f-906a390f6ba1",
+            "nickname": "mrkama",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198122004594",
+            "game_player_name": "kama",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a93329be-2481-4d4c-8e6f-098f5da8541d",
+            "nickname": "DeeVall",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a93329be-2481-4d4c-8e6f-098f5da8541d_1550959859420.jpg",
+            "membership": "free",
+            "game_player_id": "76561198286999076",
+            "game_player_name": "DeeVall xD",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "764302e7-2a1c-4640-84b8-11994035a81f",
+            "nickname": "notRxdV-",
+            "avatar": "https://distribution.faceit-cdn.net/images/f34b18d7-7379-4a0c-872d-754be51c1212.jpg",
+            "membership": "super_match_token",
+            "game_player_id": "76561198192159937",
+            "game_player_name": "RedNamedKIX",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_notRxdV-",
+        "type": ""
+      }
+    },
+    "voting": {
+      "location": {
+        "entities": [
+          {
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore",
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2",
+            "class_name": "de_dust2"
+          },
+          {
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke",
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg"
+          },
+          {
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass"
+          },
+          {
+            "name": "Ancient",
+            "class_name": "de_ancient",
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg"
+          },
+          {
+            "name": "Inferno",
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
+          },
+          {
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis"
+          }
+        ],
+        "pick": ["de_overpass"]
+      },
+      "voted_entity_types": ["location", "map"]
+    },
+    "calculate_elo": false,
+    "configured_at": 1776583299,
+    "started_at": 1776583417,
+    "finished_at": 1776585494,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-70f61854-e102-4c49-802e-87fba9ecdd9b-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-70f61854-e102-4c49-802e-87fba9ecdd9b",
+    "best_of": 1,
+    "results": {
+      "winner": "faction2",
+      "score": {
+        "faction1": 5,
+        "faction2": 13
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction2",
+        "factions": {
+          "faction2": {
+            "score": 13
+          },
+          "faction1": {
+            "score": 5
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-70f61854-e102-4c49-802e-87fba9ecdd9b",
+    "instances": [
+      {
+        "id": "1-70f61854-e102-4c49-802e-87fba9ecdd9b-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-70f61854-e102-4c49-802e-87fba9ecdd9b-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-7da89449-4b4f-489e-bb67-7a584fa00c7e",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction2": {
+        "internal_team_id": "tikivitus",
+        "faction_id": "72fee284-5917-40da-8ec6-bd953b535fd8",
+        "leader": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+        "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+        "roster": [
+          {
+            "player_id": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+            "nickname": "tikivitus",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198263820201",
+            "game_player_name": "TIKI VITUS",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "be89781c-e3ff-4fee-9a58-60fe0e66c543",
+            "nickname": "GGuf",
+            "avatar": "https://distribution.faceit-cdn.net/images/0abccbb8-e14b-4527-9ac8-3e4a97787467.jpg",
+            "membership": "free",
+            "game_player_id": "76561199216697034",
+            "game_player_name": "GUF",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "9c238068-6dcb-48b7-8098-a9e1e1c3c801",
+            "nickname": "mo4aeja",
+            "avatar": "https://distribution.faceit-cdn.net/images/da81b96d-89bb-47f0-a61c-59182c081091.jpg",
+            "membership": "free",
+            "game_player_id": "76561198152942451",
+            "game_player_name": "ׅ",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "11fe9f28-f4a7-4d31-b475-f582dfc69c54",
+            "nickname": "stepancar",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199145789507",
+            "game_player_name": "Hook",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "b3ea876b-8b7c-4c76-845b-d99698517621",
+            "nickname": "tartart",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198256135079",
+            "game_player_name": "Дядю ⛴",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_tikivitus",
+        "type": ""
+      },
+      "faction1": {
+        "internal_team_id": "maxim",
+        "faction_id": "80dd0ca7-a802-4e5a-9711-baf52583d989",
+        "leader": "7eddbff9-7ad9-4338-917c-202486757f42",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+            "nickname": "maximkJN",
+            "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198027759317",
+            "game_player_name": "maximkjn",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+            "nickname": "BARADA14",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199557968400",
+            "game_player_name": "PEDALbKA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+            "nickname": "Averi7S",
+            "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+            "membership": "free",
+            "game_player_id": "76561199559167277",
+            "game_player_name": "Averi7S",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+            "nickname": "mable",
+            "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199586536627",
+            "game_player_name": "Mable",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+            "nickname": "x1deee",
+            "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+            "membership": "premium",
+            "game_player_id": "76561199184158492",
+            "game_player_name": "۞ lucker❤",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_maximkJN",
+        "type": ""
+      }
+    },
+    "voting": {
+      "map": {
+        "entities": [
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2",
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage"
+          },
+          {
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient",
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient"
+          },
+          {
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno"
+          },
+          {
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis"
+          }
+        ],
+        "pick": ["de_ancient"]
+      },
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore"
+          }
+        ],
+        "pick": ["Singapore"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776583560,
+    "started_at": 1776583629,
+    "finished_at": 1776585067,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7da89449-4b4f-489e-bb67-7a584fa00c7e-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-7da89449-4b4f-489e-bb67-7a584fa00c7e",
+    "best_of": 1,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction2": 6,
+        "faction1": 13
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction2": {
+            "score": 6
+          },
+          "faction1": {
+            "score": 13
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-7da89449-4b4f-489e-bb67-7a584fa00c7e",
+    "instances": [
+      {
+        "id": "1-7da89449-4b4f-489e-bb67-7a584fa00c7e-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7da89449-4b4f-489e-bb67-7a584fa00c7e-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-ac83a554-0ea4-4d76-80cc-23ce8755aece",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "top6",
+        "faction_id": "d2c56aa5-7194-4b16-971a-3892993d7399",
+        "leader": "d7266322-84f3-4975-901d-e2784341cac8",
+        "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+        "roster": [
+          {
+            "player_id": "d7266322-84f3-4975-901d-e2784341cac8",
+            "nickname": "T0PSHESTbBY",
+            "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+            "membership": "free",
+            "game_player_id": "76561199413946032",
+            "game_player_name": "ubudnytiy",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d54961e6-2574-4157-8f8e-d5fb8b687d26",
+            "nickname": "VOVILAvPRIME",
+            "avatar": "https://distribution.faceit-cdn.net/images/78308665-85c3-4ab5-a027-cb5c2ccfddbe.jpg",
+            "membership": "free",
+            "game_player_id": "76561198014311512",
+            "game_player_name": "VOVILA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a749f2ef-b638-41ac-aa4f-906a390f6ba1",
+            "nickname": "mrkama",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198122004594",
+            "game_player_name": "kama",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a93329be-2481-4d4c-8e6f-098f5da8541d",
+            "nickname": "DeeVall",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a93329be-2481-4d4c-8e6f-098f5da8541d_1550959859420.jpg",
+            "membership": "free",
+            "game_player_id": "76561198286999076",
+            "game_player_name": "DeeVall xD",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "764302e7-2a1c-4640-84b8-11994035a81f",
+            "nickname": "notRxdV-",
+            "avatar": "https://distribution.faceit-cdn.net/images/f34b18d7-7379-4a0c-872d-754be51c1212.jpg",
+            "membership": "super_match_token",
+            "game_player_id": "76561198192159937",
+            "game_player_name": "RedNamedKIX",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_notRxdV-",
+        "type": ""
+      },
+      "faction2": {
+        "internal_team_id": "tikivitus",
+        "faction_id": "72fee284-5917-40da-8ec6-bd953b535fd8",
+        "leader": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+        "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+        "roster": [
+          {
+            "player_id": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+            "nickname": "tikivitus",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198263820201",
+            "game_player_name": "TIKI VITUS",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "be89781c-e3ff-4fee-9a58-60fe0e66c543",
+            "nickname": "GGuf",
+            "avatar": "https://distribution.faceit-cdn.net/images/0abccbb8-e14b-4527-9ac8-3e4a97787467.jpg",
+            "membership": "free",
+            "game_player_id": "76561199216697034",
+            "game_player_name": "GUF",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "9c238068-6dcb-48b7-8098-a9e1e1c3c801",
+            "nickname": "mo4aeja",
+            "avatar": "https://distribution.faceit-cdn.net/images/da81b96d-89bb-47f0-a61c-59182c081091.jpg",
+            "membership": "free",
+            "game_player_id": "76561198152942451",
+            "game_player_name": "ׅ",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "11fe9f28-f4a7-4d31-b475-f582dfc69c54",
+            "nickname": "stepancar",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199145789507",
+            "game_player_name": "Hook",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "b3ea876b-8b7c-4c76-845b-d99698517621",
+            "nickname": "tartart",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198256135079",
+            "game_player_name": "Дядю ⛴",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_tikivitus",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2",
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage"
+          },
+          {
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke"
+          },
+          {
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass"
+          },
+          {
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno",
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno"
+          },
+          {
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis"
+          }
+        ],
+        "pick": ["de_nuke"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776585898,
+    "started_at": 1776585977,
+    "finished_at": 1776588021,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-ac83a554-0ea4-4d76-80cc-23ce8755aece-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-ac83a554-0ea4-4d76-80cc-23ce8755aece",
+    "best_of": 1,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction1": 13,
+        "faction2": 6
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 6
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-ac83a554-0ea4-4d76-80cc-23ce8755aece",
+    "instances": [
+      {
+        "id": "1-ac83a554-0ea4-4d76-80cc-23ce8755aece-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-ac83a554-0ea4-4d76-80cc-23ce8755aece-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-300671f3-df37-41e5-8bd6-dcaa5084ffcf",
+    "stage": "GROUP",
+    "sub_stage": "GROUP_B",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "7a8fee31-6322-4a42-94c9-3d9bdac80ed6",
+    "competition_type": "hub",
+    "competition_name": "GROUP B",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction2": {
+        "internal_team_id": "maxim",
+        "faction_id": "80dd0ca7-a802-4e5a-9711-baf52583d989",
+        "leader": "7eddbff9-7ad9-4338-917c-202486757f42",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+            "nickname": "maximkJN",
+            "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198027759317",
+            "game_player_name": "maximkjn",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+            "nickname": "BARADA14",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199557968400",
+            "game_player_name": "PEDALbKA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+            "nickname": "Averi7S",
+            "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+            "membership": "free",
+            "game_player_id": "76561199559167277",
+            "game_player_name": "Averi7S",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+            "nickname": "mable",
+            "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199586536627",
+            "game_player_name": "Mable",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+            "nickname": "x1deee",
+            "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+            "membership": "premium",
+            "game_player_id": "76561199184158492",
+            "game_player_name": "۞ lucker❤",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_maximkJN",
+        "type": ""
+      },
+      "faction1": {
+        "internal_team_id": "pma",
+        "faction_id": "e0be761b-40e0-4887-b6d9-597dd9792496",
+        "leader": "d2935c4c-f301-42ec-9061-4ce857611235",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "d2935c4c-f301-42ec-9061-4ce857611235",
+            "nickname": "pm-a",
+            "avatar": "https://distribution.faceit-cdn.net/images/55bde36a-fdea-4320-9a5d-10eee79eba8a.jpg",
+            "membership": "premium",
+            "game_player_id": "76561197993369444",
+            "game_player_name": "maik.schue",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d2f67b2c-2f40-482f-a64a-03d0bd8d5ee8",
+            "nickname": "toxaxab",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198128281239",
+            "game_player_name": "sapiest",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "083c3c48-dccf-4278-8d38-3e255ceec6c2",
+            "nickname": "ALIJON17",
+            "avatar": "https://distribution.faceit-cdn.net/images/bb2efb38-37b6-4cf7-8d06-8e397a6be9c1.jpg",
+            "membership": "free",
+            "game_player_id": "76561199010066557",
+            "game_player_name": "AL1JON",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a9f47fdb-4e9d-4175-9781-487ca5a14aa0",
+            "nickname": "jeckstrelkov",
+            "avatar": "",
+            "membership": "premium",
+            "game_player_id": "76561198064501318",
+            "game_player_name": "jehbka3",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "cd550d8e-c7bd-4263-8b73-74940de78dc1",
+            "nickname": "cheshu",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199036050341",
+            "game_player_name": "ushu",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_pm-a",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore",
+            "class_name": "Singapore"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "name": "Dust2",
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg"
+          },
+          {
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage"
+          },
+          {
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke"
+          },
+          {
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass"
+          },
+          {
+            "class_name": "de_ancient",
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient"
+          },
+          {
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno"
+          },
+          {
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis"
+          }
+        ],
+        "pick": ["de_dust2"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776586179,
+    "started_at": 1776586336,
+    "finished_at": 1776588153,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-300671f3-df37-41e5-8bd6-dcaa5084ffcf-1-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-300671f3-df37-41e5-8bd6-dcaa5084ffcf",
+    "best_of": 1,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction1": 13,
+        "faction2": 9
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction2": {
+            "score": 9
+          },
+          "faction1": {
+            "score": 13
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-300671f3-df37-41e5-8bd6-dcaa5084ffcf",
+    "instances": [
+      {
+        "id": "1-300671f3-df37-41e5-8bd6-dcaa5084ffcf-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-300671f3-df37-41e5-8bd6-dcaa5084ffcf-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
     "match_id": "1-18a7f601-34ea-45f8-82a4-9607625f5385",
     "stage": "GROUP",
     "sub_stage": "GROUP_A",
@@ -1519,6 +3043,888 @@
         "round": 1,
         "demos": [
           "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-571eff52-8ff8-49ef-8044-6c94c916ec67-1-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4",
+    "stage": "PLAY_OFF",
+    "sub_stage": "SEMI_FINAL",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "47f42300-3306-40da-a189-cb49b6e303c7",
+    "competition_type": "hub",
+    "competition_name": "SEMI-FINAL",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction2": {
+        "internal_team_id": "melon",
+        "faction_id": "60506692-1532-4fba-891e-c92e0bb80a29",
+        "leader": "b8946dcc-6832-4dea-acb7-91f459bfe419",
+        "avatar": "https://distribution.faceit-cdn.net/images/f8ba0b83-4323-41f7-b5b8-b18800b7f414.jpeg",
+        "roster": [
+          {
+            "player_id": "b8946dcc-6832-4dea-acb7-91f459bfe419",
+            "nickname": "niksalin",
+            "avatar": "https://distribution.faceit-cdn.net/images/f8ba0b83-4323-41f7-b5b8-b18800b7f414.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198096641476",
+            "game_player_name": "✪niksalin",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "3bb603bb-af2c-470c-a458-1e9ce3035955",
+            "nickname": "mertasari",
+            "avatar": "https://distribution.faceit-cdn.net/images/3a911b8a-9423-4600-9dae-fda5bf246705.jpg",
+            "membership": "free",
+            "game_player_id": "76561199836124790",
+            "game_player_name": "dany_halyavin",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "4f2f7508-99cd-4770-9ae4-88e545e5a7f2",
+            "nickname": "P4VLENTIY",
+            "avatar": "https://distribution.faceit-cdn.net/images/8cd6c4b3-2204-4415-ad95-64748c1cb39c.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198802804964",
+            "game_player_name": "PA$HA",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d05fbcd2-f301-44eb-9a91-7963be84d6f5",
+            "nickname": "Mozzie404",
+            "avatar": "https://distribution.faceit-cdn.net/images/21c3e3b1-7b85-43ee-b289-03280b857680.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199520916407",
+            "game_player_name": "Mozzie",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "10a04107-24a2-47de-96c9-cb41d3b79294",
+            "nickname": "Just_Day",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198982381887",
+            "game_player_name": "Брат Камы",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_niksalin",
+        "type": "lobby"
+      },
+      "faction1": {
+        "internal_team_id": "top6",
+        "faction_id": "d2c56aa5-7194-4b16-971a-3892993d7399",
+        "leader": "d7266322-84f3-4975-901d-e2784341cac8",
+        "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+        "roster": [
+          {
+            "player_id": "d7266322-84f3-4975-901d-e2784341cac8",
+            "nickname": "T0PSHESTbBY",
+            "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+            "membership": "free",
+            "game_player_id": "76561199413946032",
+            "game_player_name": "ubudnytiy",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d54961e6-2574-4157-8f8e-d5fb8b687d26",
+            "nickname": "VOVILAvPRIME",
+            "avatar": "https://distribution.faceit-cdn.net/images/78308665-85c3-4ab5-a027-cb5c2ccfddbe.jpg",
+            "membership": "free",
+            "game_player_id": "76561198014311512",
+            "game_player_name": "VOVILA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a749f2ef-b638-41ac-aa4f-906a390f6ba1",
+            "nickname": "mrkama",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198122004594",
+            "game_player_name": "kama",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "a93329be-2481-4d4c-8e6f-098f5da8541d",
+            "nickname": "DeeVall",
+            "avatar": "https://assets.faceit-cdn.net/avatars/a93329be-2481-4d4c-8e6f-098f5da8541d_1550959859420.jpg",
+            "membership": "free",
+            "game_player_id": "76561198286999076",
+            "game_player_name": "DeeVall xD",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "764302e7-2a1c-4640-84b8-11994035a81f",
+            "nickname": "notRxdV-",
+            "avatar": "https://distribution.faceit-cdn.net/images/f34b18d7-7379-4a0c-872d-754be51c1212.jpg",
+            "membership": "super_match_token",
+            "game_player_id": "76561198192159937",
+            "game_player_name": "RedNamedKIX",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_notRxdV-",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore",
+            "class_name": "Singapore"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2"
+          },
+          {
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage"
+          },
+          {
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke"
+          },
+          {
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg"
+          },
+          {
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient"
+          },
+          {
+            "name": "Inferno",
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
+          },
+          {
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis"
+          }
+        ],
+        "pick": ["de_dust2", "de_inferno", "de_nuke"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776595791,
+    "started_at": 1776596224,
+    "finished_at": 1776598328,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-1-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-2-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-3-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4",
+    "best_of": 3,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction2": 1,
+        "faction1": 2
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction2",
+        "factions": {
+          "faction1": {
+            "score": 11
+          },
+          "faction2": {
+            "score": 13
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 8
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 8
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4",
+    "instances": [
+      {
+        "id": "1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-1-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-2-1",
+        "round": 2,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-2-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-3-1",
+        "round": 3,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9e6eedfd-e0d9-48e9-85fa-315ce0e6e6f4-3-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-7966b776-7911-499f-b9fa-06f10c6b5f3e",
+    "stage": "PLAY_OFF",
+    "sub_stage": "SEMI_FINAL",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "47f42300-3306-40da-a189-cb49b6e303c7",
+    "competition_type": "hub",
+    "competition_name": "SEMI-FINAL",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "rufire",
+        "faction_id": "aac46b9c-aa31-4e8c-b8e3-9f029a9e1e44",
+        "leader": "a6b12e5e-f163-4af2-83d5-4ecd7670b54b",
+        "avatar": "https://assets.faceit-cdn.net/avatars/1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d_1550495996149.png",
+        "roster": [
+          {
+            "player_id": "a6b12e5e-f163-4af2-83d5-4ecd7670b54b",
+            "nickname": "samoletek",
+            "avatar": "https://distribution.faceit-cdn.net/images/4a81a7ec-4cd8-42fd-853e-f979f1265a7d.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198131625503",
+            "game_player_name": "samotech",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "8141490a-df40-42fc-83e2-c821e0378b3e",
+            "nickname": "killswitch07",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198123560405",
+            "game_player_name": "killswitch",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "aaf97ab0-859c-44a1-b400-ead0c8f649ae",
+            "nickname": "Finnrell",
+            "avatar": "https://assets.faceit-cdn.net/avatars/aaf97ab0-859c-44a1-b400-ead0c8f649ae_1550543144186.png",
+            "membership": "free",
+            "game_player_id": "76561198037563838",
+            "game_player_name": "ChaosNAnarchy",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "1078a459-9838-4674-af25-2aaa2d6d48aa",
+            "nickname": "SHANT8",
+            "avatar": "https://distribution.faceit-cdn.net/images/5345ec92-2f03-473c-b57c-61a574b2e245.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198791916489",
+            "game_player_name": "sardarianshant",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d",
+            "nickname": "RuFire",
+            "avatar": "https://assets.faceit-cdn.net/avatars/1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d_1550495996149.png",
+            "membership": "esea",
+            "game_player_id": "76561198015208369",
+            "game_player_name": "◢ ◤ RuFire",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_RuFire",
+        "type": "lobby"
+      },
+      "faction2": {
+        "internal_team_id": "maxim",
+        "faction_id": "80dd0ca7-a802-4e5a-9711-baf52583d989",
+        "leader": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+            "nickname": "BARADA14",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199557968400",
+            "game_player_name": "PEDALbKA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+            "nickname": "Averi7S",
+            "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+            "membership": "free",
+            "game_player_id": "76561199559167277",
+            "game_player_name": "Averi7S",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+            "nickname": "mable",
+            "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199586536627",
+            "game_player_name": "Mable",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+            "nickname": "x1deee",
+            "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+            "membership": "premium",
+            "game_player_id": "76561199184158492",
+            "game_player_name": "۞ lucker❤",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+            "nickname": "maximkJN",
+            "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198027759317",
+            "game_player_name": "maximkjn",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_maximkJN",
+        "type": ""
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "entities": [
+          {
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
+            "name": "Singapore"
+          }
+        ],
+        "pick": ["Singapore"]
+      },
+      "map": {
+        "entities": [
+          {
+            "class_name": "de_dust2",
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage",
+            "guid": "de_mirage"
+          },
+          {
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke",
+            "class_name": "de_nuke",
+            "game_map_id": "de_nuke"
+          },
+          {
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass",
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass"
+          },
+          {
+            "class_name": "de_ancient",
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient"
+          },
+          {
+            "class_name": "de_inferno",
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno"
+          },
+          {
+            "guid": "de_anubis",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis"
+          }
+        ],
+        "pick": ["de_ancient", "de_overpass", "de_nuke"]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776595868,
+    "started_at": 1776596134,
+    "finished_at": 1776597481,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-1-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-2-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-3-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-7966b776-7911-499f-b9fa-06f10c6b5f3e",
+    "best_of": 3,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction1": 2,
+        "faction2": 1
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction2",
+        "factions": {
+          "faction2": {
+            "score": 13
+          },
+          "faction1": {
+            "score": 9
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 10
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 1
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-7966b776-7911-499f-b9fa-06f10c6b5f3e",
+    "instances": [
+      {
+        "id": "1-7966b776-7911-499f-b9fa-06f10c6b5f3e-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-1-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-7966b776-7911-499f-b9fa-06f10c6b5f3e-2-1",
+        "round": 2,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-2-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-7966b776-7911-499f-b9fa-06f10c6b5f3e-3-1",
+        "round": 3,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-7966b776-7911-499f-b9fa-06f10c6b5f3e-3-1.dem.zst"
+        ]
+      }
+    ]
+  },
+  {
+    "match_id": "1-9fbc8534-20ff-40ab-be31-a6094cb890c7",
+    "stage": "PLAY_OFF",
+    "sub_stage": "THIRD_PLACE",
+    "version": 2,
+    "game": "cs2",
+    "region": "SEA",
+    "competition_id": "47f42300-3306-40da-a189-cb49b6e303c7",
+    "competition_type": "hub",
+    "competition_name": "SEMI-FINAL",
+    "organizer_id": "5b8ae530-20d7-4a4b-8db0-c7403dec4b42",
+    "teams": {
+      "faction1": {
+        "internal_team_id": "maxim",
+        "faction_id": "80dd0ca7-a802-4e5a-9711-baf52583d989",
+        "leader": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+        "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+        "roster": [
+          {
+            "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+            "nickname": "x1deee",
+            "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+            "membership": "premium",
+            "game_player_id": "76561199184158492",
+            "game_player_name": "۞ lucker❤",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+            "nickname": "BARADA14",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561199557968400",
+            "game_player_name": "PEDALbKA",
+            "game_skill_level": 7,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+            "nickname": "Averi7S",
+            "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+            "membership": "free",
+            "game_player_id": "76561199559167277",
+            "game_player_name": "Averi7S",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+            "nickname": "mable",
+            "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199586536627",
+            "game_player_name": "Mable",
+            "game_skill_level": 5,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+            "nickname": "maximkJN",
+            "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198027759317",
+            "game_player_name": "maximkjn",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_maximkJN",
+        "type": ""
+      },
+      "faction2": {
+        "internal_team_id": "melon",
+        "faction_id": "60506692-1532-4fba-891e-c92e0bb80a29",
+        "leader": "b8946dcc-6832-4dea-acb7-91f459bfe419",
+        "avatar": "https://distribution.faceit-cdn.net/images/f8ba0b83-4323-41f7-b5b8-b18800b7f414.jpeg",
+        "roster": [
+          {
+            "player_id": "b8946dcc-6832-4dea-acb7-91f459bfe419",
+            "nickname": "niksalin",
+            "avatar": "https://distribution.faceit-cdn.net/images/f8ba0b83-4323-41f7-b5b8-b18800b7f414.jpeg",
+            "membership": "free",
+            "game_player_id": "76561198096641476",
+            "game_player_name": "✪niksalin",
+            "game_skill_level": 10,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "3bb603bb-af2c-470c-a458-1e9ce3035955",
+            "nickname": "mertasari",
+            "avatar": "https://distribution.faceit-cdn.net/images/3a911b8a-9423-4600-9dae-fda5bf246705.jpg",
+            "membership": "free",
+            "game_player_id": "76561199836124790",
+            "game_player_name": "dany_halyavin",
+            "game_skill_level": 8,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "4f2f7508-99cd-4770-9ae4-88e545e5a7f2",
+            "nickname": "P4VLENTIY",
+            "avatar": "https://distribution.faceit-cdn.net/images/8cd6c4b3-2204-4415-ad95-64748c1cb39c.jpg",
+            "membership": "premium",
+            "game_player_id": "76561198802804964",
+            "game_player_name": "PA$HA",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "d05fbcd2-f301-44eb-9a91-7963be84d6f5",
+            "nickname": "Mozzie404",
+            "avatar": "https://distribution.faceit-cdn.net/images/21c3e3b1-7b85-43ee-b289-03280b857680.jpg",
+            "membership": "premium",
+            "game_player_id": "76561199520916407",
+            "game_player_name": "Mozzie",
+            "game_skill_level": 9,
+            "anticheat_required": true
+          },
+          {
+            "player_id": "10a04107-24a2-47de-96c9-cb41d3b79294",
+            "nickname": "Just_Day",
+            "avatar": "",
+            "membership": "free",
+            "game_player_id": "76561198982381887",
+            "game_player_name": "Брат Камы",
+            "game_skill_level": 6,
+            "anticheat_required": true
+          }
+        ],
+        "substituted": false,
+        "name": "team_niksalin",
+        "type": "lobby"
+      }
+    },
+    "voting": {
+      "voted_entity_types": ["location", "map"],
+      "location": {
+        "pick": ["Singapore"],
+        "entities": [
+          {
+            "name": "Singapore",
+            "class_name": "Singapore",
+            "game_location_id": "Singapore",
+            "guid": "Singapore",
+            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
+            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
+          }
+        ]
+      },
+      "map": {
+        "pick": ["de_nuke", "de_anubis", "de_mirage"],
+        "entities": [
+          {
+            "game_map_id": "de_dust2",
+            "guid": "de_dust2",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
+            "name": "Dust2",
+            "class_name": "de_dust2"
+          },
+          {
+            "guid": "de_mirage",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
+            "name": "Mirage",
+            "class_name": "de_mirage",
+            "game_map_id": "de_mirage"
+          },
+          {
+            "game_map_id": "de_nuke",
+            "guid": "de_nuke",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
+            "name": "Nuke",
+            "class_name": "de_nuke"
+          },
+          {
+            "guid": "de_overpass",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
+            "name": "Overpass",
+            "class_name": "de_overpass",
+            "game_map_id": "de_overpass"
+          },
+          {
+            "game_map_id": "de_ancient",
+            "guid": "de_ancient",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
+            "name": "Ancient",
+            "class_name": "de_ancient"
+          },
+          {
+            "game_map_id": "de_inferno",
+            "guid": "de_inferno",
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
+            "name": "Inferno",
+            "class_name": "de_inferno"
+          },
+          {
+            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
+            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
+            "name": "Anubis",
+            "class_name": "de_anubis",
+            "game_map_id": "de_anubis",
+            "guid": "de_anubis"
+          }
+        ]
+      }
+    },
+    "calculate_elo": false,
+    "configured_at": 1776603459,
+    "started_at": 1776603633,
+    "finished_at": 1776605788,
+    "demo_url": [
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-1-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-2-1.dem.zst",
+      "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-3-1.dem.zst"
+    ],
+    "chat_room_id": "match-1-9fbc8534-20ff-40ab-be31-a6094cb890c7",
+    "best_of": 3,
+    "results": {
+      "winner": "faction1",
+      "score": {
+        "faction1": 2,
+        "faction2": 1
+      }
+    },
+    "detailed_results": [
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 10
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction2",
+        "factions": {
+          "faction1": {
+            "score": 11
+          },
+          "faction2": {
+            "score": 13
+          }
+        }
+      },
+      {
+        "asc_score": false,
+        "winner": "faction1",
+        "factions": {
+          "faction1": {
+            "score": 13
+          },
+          "faction2": {
+            "score": 8
+          }
+        }
+      }
+    ],
+    "status": "FINISHED",
+    "faceit_url": "https://www.faceit.com/{lang}/cs2/room/1-9fbc8534-20ff-40ab-be31-a6094cb890c7",
+    "instances": [
+      {
+        "id": "1-9fbc8534-20ff-40ab-be31-a6094cb890c7-1-1",
+        "round": 1,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-1-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-9fbc8534-20ff-40ab-be31-a6094cb890c7-2-1",
+        "round": 2,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-2-1.dem.zst"
+        ]
+      },
+      {
+        "id": "1-9fbc8534-20ff-40ab-be31-a6094cb890c7-3-1",
+        "round": 3,
+        "demos": [
+          "https://demos-us-east.backblaze.faceit-cdn.net/cs2/1-9fbc8534-20ff-40ab-be31-a6094cb890c7-3-1.dem.zst"
         ]
       }
     ]
