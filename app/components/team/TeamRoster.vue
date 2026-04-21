@@ -17,24 +17,25 @@ defineProps<{ roster: Player[], leaderId?: string }>()
         <PlayerAvatar
           :src="player.avatar"
           :nickname="player.nickname"
-          size="md"
+          size="sm"
         />
         <div class="flex-1 min-w-0">
           <p class="text-white font-medium truncate">
             {{ player.nickname }}
           </p>
-          <p class="text-xs text-zinc-500">
-            Skill Level {{ player.skillLevel }}
-          </p>
         </div>
-        <UBadge
-          v-if="leaderId && player.id === leaderId"
-          color="primary"
-          variant="soft"
-          size="xs"
-        >
-          Leader
-        </UBadge>
+        <div class="flex items-center gap-2 shrink-0">
+          <UBadge
+            v-if="leaderId && player.id === leaderId"
+            color="primary"
+            variant="soft"
+            size="xs"
+          >
+            Leader
+          </UBadge>
+          <span class="text-sm text-zinc-500 tabular-nums">{{ player.faceitElo }}</span>
+          <FaceitSkillBadge :level="player.skillLevel" :size="26" />
+        </div>
       </NuxtLink>
     </li>
   </ul>
