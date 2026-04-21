@@ -20,6 +20,7 @@ function mapRawPlayer(raw: RawPlayer, internalTeamId: string): Player {
     gamePlayerId: raw.game_player_id,
     gamePlayerName: raw.game_player_name,
     skillLevel: raw.game_skill_level,
+    faceitElo: 0,
     internalTeamId
   }
 }

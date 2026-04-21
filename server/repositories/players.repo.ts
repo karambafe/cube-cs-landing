@@ -1,7 +1,14 @@
 import { allMatches } from './matches.repo'
+import { getPlayersMetaMap } from '../utils/data-source'
 import type { Player } from '~~/shared/types'
 
 let cache: Player[] | null = null
+
+function enrichWithMeta(player: Player): Player {
+  const meta = getPlayersMetaMap().get(player.id)
+  if (!meta) return player
+  return { ...player, skillLevel: meta.skillLevel, faceitElo: meta.faceitElo }
+}
 
 function loadAll(): Player[] {
   if (cache) return cache
@@ -15,7 +22,7 @@ function loadAll(): Player[] {
       }
     }
   }
-  cache = [...byId.values()].sort((a, b) => a.nickname.localeCompare(b.nickname))
+  cache = [...byId.values()].map(enrichWithMeta).sort((a, b) => a.nickname.localeCompare(b.nickname))
   return cache
 }
 

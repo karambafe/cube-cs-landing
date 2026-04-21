@@ -1,4 +1,4 @@
-import { getInternalTeams } from '../utils/data-source'
+import { getInternalTeams, getPlayersMetaMap } from '../utils/data-source'
 import { allMatches } from './matches.repo'
 import type { Team, Player, InternalTeamRaw, Match, TeamSide } from '~~/shared/types'
 
@@ -39,7 +39,13 @@ function aggregateRoster(teamId: string, matches: Match[]): Player[] {
       }
     }
   }
-  return [...byId.values()].sort((a, b) => a.nickname.localeCompare(b.nickname))
+  const meta = getPlayersMetaMap()
+  return [...byId.values()]
+    .map(p => {
+      const m = meta.get(p.id)
+      return m ? { ...p, skillLevel: m.skillLevel, faceitElo: m.faceitElo } : p
+    })
+    .sort((a, b) => b.faceitElo - a.faceitElo)
 }
 
 function computeRecord(teamId: string, matches: Match[]): { played: number, wins: number, losses: number } {

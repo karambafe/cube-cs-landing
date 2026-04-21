@@ -24,6 +24,21 @@ defineProps<{ team: Team }>()
         </p>
       </div>
     </div>
+
+    <ul class="space-y-1.5 border-t border-white/5 pt-3">
+      <li
+        v-for="player in team.roster"
+        :key="player.id"
+        class="flex items-center justify-between gap-2 text-xs"
+      >
+        <span class="text-zinc-300 truncate">{{ player.nickname }}</span>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <span class="text-zinc-500 tabular-nums">{{ player.faceitElo }}</span>
+          <FaceitSkillBadge :level="player.skillLevel" :size="22" />
+        </div>
+      </li>
+    </ul>
+
     <div class="flex items-center justify-between text-xs text-zinc-400 pt-3 border-t border-white/5">
       <span>{{ team.matchesPlayed }} matches</span>
       <span>

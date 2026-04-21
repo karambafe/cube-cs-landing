@@ -5,5 +5,6 @@ export interface Player {
   gamePlayerId: string
   gamePlayerName: string
   skillLevel: number
+  faceitElo: number
   internalTeamId: string
 }
