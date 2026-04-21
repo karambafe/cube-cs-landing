@@ -25,7 +25,7 @@ const GROUP_LABEL: Record<string, string> = {
           <th class="text-left px-5 py-2 font-medium">
             #
           </th>
-          <th class="text-left px-2 py-2 font-medium">
+          <th class="text-left px-2 py-2 font-medium w-full">
             Team
           </th>
           <th class="text-right px-2 py-2 font-medium w-10">
@@ -37,7 +37,7 @@ const GROUP_LABEL: Record<string, string> = {
           <th class="text-right px-2 py-2 font-medium w-10">
             L
           </th>
-          <th class="text-right px-2 py-2 font-medium w-20">
+          <th class="text-right px-2 py-2 font-medium w-20 hidden sm:table-cell">
             Rounds
           </th>
           <th class="text-right px-5 py-2 font-medium w-12">
@@ -87,7 +87,7 @@ const GROUP_LABEL: Record<string, string> = {
           <td class="px-2 py-3 text-right text-rose-400 tabular-nums">
             {{ row.losses }}
           </td>
-          <td class="px-2 py-3 text-right text-zinc-300 tabular-nums">
+          <td class="px-2 py-3 text-right text-zinc-300 tabular-nums hidden sm:table-cell">
             <span>{{ row.roundsWon }}:{{ row.roundsLost }}</span>
             <span
               class="ml-1 text-xs"
