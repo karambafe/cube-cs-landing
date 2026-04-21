@@ -4,6 +4,7 @@ import type { MatchListItem } from '~~/shared/types'
 interface Props {
   match: MatchListItem
   variant?: 'list' | 'compact'
+  perspectiveTeamId?: string
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -13,12 +14,19 @@ const props = withDefaults(defineProps<Props>(), {
 const team1Won = computed(() => props.match.winner === 'team1')
 const team2Won = computed(() => props.match.winner === 'team2')
 const hasResult = computed(() => props.match.status === 'FINISHED' && props.match.winner)
+
+const perspectiveWon = computed(() => {
+  if (!props.perspectiveTeamId || !hasResult.value) return null
+  const side = props.match.team1.internalTeamId === props.perspectiveTeamId ? 'team1' : 'team2'
+  return props.match.winner === side
+})
 </script>
 
 <template>
   <NuxtLink
     :to="`/match/${match.id}`"
-    class="group block rounded-xl border border-white/5 bg-[var(--tournament-surface)] hover:bg-[var(--tournament-surface-hover)] hover:border-primary-500/40 transition"
+    class="group block rounded-xl border bg-[var(--tournament-surface)] hover:bg-[var(--tournament-surface-hover)] transition"
+    :class="perspectiveWon === true ? 'border-emerald-500/50 hover:border-primary-500/40' : perspectiveWon === false ? 'border-rose-500/50 hover:border-primary-500/40' : 'border-white/5 hover:border-primary-500/40'"
   >
     <div class="px-4 py-3 flex items-center gap-4">
       <div class="flex-1 min-w-0 space-y-2">

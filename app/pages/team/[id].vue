@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Team, MatchListItem } from '~~/shared/types'
+import type { Team, MatchListItem, MatchSubStage } from '~~/shared/types'
 
 const route = useRoute()
 const teamId = computed(() => String(route.params.id))
@@ -11,6 +11,27 @@ const { data: matches } = await useFetch<MatchListItem[]>('/api/matches', {
 
 useSeoMeta({
   title: () => team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Team'
+})
+
+const SUB_STAGE_ORDER: MatchSubStage[] = ['FINAL', 'THIRD_PLACE', 'SEMI_FINAL', 'GROUP_B', 'GROUP_A']
+const SUB_STAGE_LABEL: Record<MatchSubStage, string> = {
+  GROUP_A: 'Group A',
+  GROUP_B: 'Group B',
+  SEMI_FINAL: 'Semifinal',
+  THIRD_PLACE: '3rd Place',
+  FINAL: 'Final'
+}
+
+const matchGroups = computed(() => {
+  if (!matches.value?.length) return []
+  const grouped = new Map<MatchSubStage, MatchListItem[]>()
+  for (const m of matches.value) {
+    if (!grouped.has(m.subStage)) grouped.set(m.subStage, [])
+    grouped.get(m.subStage)!.push(m)
+  }
+  return SUB_STAGE_ORDER
+    .filter(s => grouped.has(s))
+    .map(s => ({ subStage: s, label: SUB_STAGE_LABEL[s], matches: grouped.get(s)! }))
 })
 </script>
 
@@ -61,16 +82,27 @@ useSeoMeta({
         />
       </section>
 
-      <section v-if="matches?.length">
-        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
+      <section v-if="matchGroups.length">
+        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-4">
           Matches
         </h2>
-        <div class="space-y-2">
-          <MatchCard
-            v-for="m in matches"
-            :key="m.id"
-            :match="m"
-          />
+        <div class="space-y-6">
+          <div
+            v-for="group in matchGroups"
+            :key="group.subStage"
+          >
+            <h3 class="text-xs uppercase tracking-widest text-zinc-600 mb-2">
+              {{ group.label }}
+            </h3>
+            <div class="space-y-2">
+              <MatchCard
+                v-for="m in group.matches"
+                :key="m.id"
+                :match="m"
+                :perspective-team-id="teamId"
+              />
+            </div>
+          </div>
         </div>
       </section>
     </template>
