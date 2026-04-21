@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const links = [
-  { label: 'Группы', to: '/#groups' },
-  { label: 'Плей-офф', to: '/#playoffs' },
-  { label: 'Команды', to: '/#teams' }
+  { label: 'Groups', to: '/#groups' },
+  { label: 'Playoffs', to: '/#playoffs' },
+  { label: 'Teams', to: '/#teams' }
 ]
 </script>
 
@@ -33,7 +33,6 @@ const links = [
           {{ link.label }}
         </NuxtLink>
       </nav>
-      <UColorModeButton />
     </template>
   </UHeader>
 </template>
