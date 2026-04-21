@@ -1,0 +1,362 @@
+[
+  {
+    "player_id": "3f5d57da-9afb-4520-829b-8e34a4eb74df",
+    "nickname": "unfocused",
+    "avatar": "https://distribution.faceit-cdn.net/images/9967d91b-ca8a-47ca-a7eb-660add0731e2.jpg",
+    "country": "me",
+    "faceit_url": "https://www.faceit.com/{lang}/players/unfocused",
+    "skill_level": 10,
+    "faceit_elo": 2159
+  },
+  {
+    "player_id": "0dc6477d-aa61-4b7d-b797-37f0882c732a",
+    "nickname": "ketsu",
+    "avatar": "https://distribution.faceit-cdn.net/images/76b33ffe-ca69-4b83-b272-f970d358b4c1.jpeg",
+    "country": "ua",
+    "faceit_url": "https://www.faceit.com/{lang}/players/ketsu",
+    "skill_level": 5,
+    "faceit_elo": 1086
+  },
+  {
+    "player_id": "b09320c8-e1ad-4cf9-a69f-0b893a616dc4",
+    "nickname": "kfe",
+    "avatar": "https://distribution.faceit-cdn.net/images/4d08b71d-49e5-4264-bded-2d05946be104.jpeg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/kfe",
+    "skill_level": 8,
+    "faceit_elo": 1533
+  },
+  {
+    "player_id": "1aab40af-5f65-4ff3-9b4a-3c82380f19b8",
+    "nickname": "trifik1717",
+    "avatar": "https://distribution.faceit-cdn.net/images/4e4e1a11-ef88-4406-b306-3cea71ded9ed.jpg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/trifik1717",
+    "skill_level": 10,
+    "faceit_elo": 2183
+  },
+  {
+    "player_id": "23dc0f9c-9eb0-4111-8644-ef04f9d38298",
+    "nickname": "-SNAPE-",
+    "avatar": "https://distribution.faceit-cdn.net/images/327d0f35-84f9-4be7-a5fd-381051bebc68.jpeg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/-SNAPE-",
+    "skill_level": 6,
+    "faceit_elo": 1328
+  },
+  {
+    "player_id": "b8946dcc-6832-4dea-acb7-91f459bfe419",
+    "nickname": "niksalin",
+    "avatar": "https://distribution.faceit-cdn.net/images/f8ba0b83-4323-41f7-b5b8-b18800b7f414.jpeg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/niksalin",
+    "skill_level": 10,
+    "faceit_elo": 2774
+  },
+  {
+    "player_id": "3bb603bb-af2c-470c-a458-1e9ce3035955",
+    "nickname": "mertasari",
+    "avatar": "https://distribution.faceit-cdn.net/images/3a911b8a-9423-4600-9dae-fda5bf246705.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/mertasari",
+    "skill_level": 8,
+    "faceit_elo": 1630
+  },
+  {
+    "player_id": "4f2f7508-99cd-4770-9ae4-88e545e5a7f2",
+    "nickname": "P4VLENTIY",
+    "avatar": "https://distribution.faceit-cdn.net/images/8cd6c4b3-2204-4415-ad95-64748c1cb39c.jpg",
+    "country": "ua",
+    "faceit_url": "https://www.faceit.com/{lang}/players/P4VLENTIY",
+    "skill_level": 6,
+    "faceit_elo": 1205
+  },
+  {
+    "player_id": "d05fbcd2-f301-44eb-9a91-7963be84d6f5",
+    "nickname": "Mozzie404",
+    "avatar": "https://distribution.faceit-cdn.net/images/21c3e3b1-7b85-43ee-b289-03280b857680.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/Mozzie404",
+    "skill_level": 9,
+    "faceit_elo": 1791
+  },
+  {
+    "player_id": "10a04107-24a2-47de-96c9-cb41d3b79294",
+    "nickname": "Just_Day",
+    "avatar": "",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/Just_Day",
+    "skill_level": 6,
+    "faceit_elo": 1272
+  },
+  {
+    "player_id": "d2935c4c-f301-42ec-9061-4ce857611235",
+    "nickname": "pm-a",
+    "avatar": "https://distribution.faceit-cdn.net/images/55bde36a-fdea-4320-9a5d-10eee79eba8a.jpg",
+    "country": "ua",
+    "faceit_url": "https://www.faceit.com/{lang}/players/pm-a",
+    "skill_level": 10,
+    "faceit_elo": 2514
+  },
+  {
+    "player_id": "d2f67b2c-2f40-482f-a64a-03d0bd8d5ee8",
+    "nickname": "toxaxab",
+    "avatar": "",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/toxaxab",
+    "skill_level": 6,
+    "faceit_elo": 1269
+  },
+  {
+    "player_id": "083c3c48-dccf-4278-8d38-3e255ceec6c2",
+    "nickname": "ALIJON17",
+    "avatar": "https://distribution.faceit-cdn.net/images/bb2efb38-37b6-4cf7-8d06-8e397a6be9c1.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/ALIJON17",
+    "skill_level": 9,
+    "faceit_elo": 1809
+  },
+  {
+    "player_id": "a9f47fdb-4e9d-4175-9781-487ca5a14aa0",
+    "nickname": "raaAga",
+    "avatar": "",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/raaAga",
+    "skill_level": 6,
+    "faceit_elo": 1280
+  },
+  {
+    "player_id": "cd550d8e-c7bd-4263-8b73-74940de78dc1",
+    "nickname": "cheshu",
+    "avatar": "",
+    "country": "kz",
+    "faceit_url": "https://www.faceit.com/{lang}/players/cheshu",
+    "skill_level": 6,
+    "faceit_elo": 1311
+  },
+  {
+    "player_id": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
+    "nickname": "tikivitus",
+    "avatar": "https://assets.faceit-cdn.net/avatars/a06027e6-65b9-4a35-90e3-d74b06ddaee3_1551793520740.jpg",
+    "country": "kz",
+    "faceit_url": "https://www.faceit.com/{lang}/players/tikivitus",
+    "skill_level": 10,
+    "faceit_elo": 2750
+  },
+  {
+    "player_id": "be89781c-e3ff-4fee-9a58-60fe0e66c543",
+    "nickname": "GGuf",
+    "avatar": "https://distribution.faceit-cdn.net/images/0abccbb8-e14b-4527-9ac8-3e4a97787467.jpg",
+    "country": "gb",
+    "faceit_url": "https://www.faceit.com/{lang}/players/GGuf",
+    "skill_level": 10,
+    "faceit_elo": 2044
+  },
+  {
+    "player_id": "9c238068-6dcb-48b7-8098-a9e1e1c3c801",
+    "nickname": "mo4aeja",
+    "avatar": "https://distribution.faceit-cdn.net/images/da81b96d-89bb-47f0-a61c-59182c081091.jpg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/mo4aeja",
+    "skill_level": 5,
+    "faceit_elo": 1192
+  },
+  {
+    "player_id": "11fe9f28-f4a7-4d31-b475-f582dfc69c54",
+    "nickname": "stepancar",
+    "avatar": "",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/stepancar",
+    "skill_level": 5,
+    "faceit_elo": 1188
+  },
+  {
+    "player_id": "b3ea876b-8b7c-4c76-845b-d99698517621",
+    "nickname": "tartart",
+    "avatar": "",
+    "country": "jp",
+    "faceit_url": "https://www.faceit.com/{lang}/players/tartart",
+    "skill_level": 9,
+    "faceit_elo": 1852
+  },
+  {
+    "player_id": "d7266322-84f3-4975-901d-e2784341cac8",
+    "nickname": "T0PSHESTbBY",
+    "avatar": "https://distribution.faceit-cdn.net/images/978a8e16-77f7-4593-9c27-3967cc4085f4.jpg",
+    "country": "by",
+    "faceit_url": "https://www.faceit.com/{lang}/players/T0PSHESTbBY",
+    "skill_level": 10,
+    "faceit_elo": 2380
+  },
+  {
+    "player_id": "d54961e6-2574-4157-8f8e-d5fb8b687d26",
+    "nickname": "VOVILAvPRIME",
+    "avatar": "https://distribution.faceit-cdn.net/images/78308665-85c3-4ab5-a027-cb5c2ccfddbe.jpg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/VOVILAvPRIME",
+    "skill_level": 8,
+    "faceit_elo": 1581
+  },
+  {
+    "player_id": "a749f2ef-b638-41ac-aa4f-906a390f6ba1",
+    "nickname": "mrkama",
+    "avatar": "",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/mrkama",
+    "skill_level": 5,
+    "faceit_elo": 1148
+  },
+  {
+    "player_id": "a93329be-2481-4d4c-8e6f-098f5da8541d",
+    "nickname": "DeeVall",
+    "avatar": "https://assets.faceit-cdn.net/avatars/a93329be-2481-4d4c-8e6f-098f5da8541d_1550959859420.jpg",
+    "country": "gb",
+    "faceit_url": "https://www.faceit.com/{lang}/players/DeeVall",
+    "skill_level": 5,
+    "faceit_elo": 1121
+  },
+  {
+    "player_id": "764302e7-2a1c-4640-84b8-11994035a81f",
+    "nickname": "notRxdV-",
+    "avatar": "https://distribution.faceit-cdn.net/images/f34b18d7-7379-4a0c-872d-754be51c1212.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/notRxdV-",
+    "skill_level": 10,
+    "faceit_elo": 2149
+  },
+  {
+    "player_id": "7eddbff9-7ad9-4338-917c-202486757f42",
+    "nickname": "maximkJN",
+    "avatar": "https://distribution.faceit-cdn.net/images/fadd2129-2d0d-4a72-a3ba-029c5f466ca5.jpeg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/maximkJN",
+    "skill_level": 10,
+    "faceit_elo": 2460
+  },
+  {
+    "player_id": "af41d8a8-9bdf-44d7-8add-2e6be42ca4d7",
+    "nickname": "BARADA14",
+    "avatar": "",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/BARADA14",
+    "skill_level": 7,
+    "faceit_elo": 1440
+  },
+  {
+    "player_id": "bfea24ef-5595-4383-b8ce-5e319b075e46",
+    "nickname": "Averi7S",
+    "avatar": "https://distribution.faceit-cdn.net/images/4e59c6e0-8e54-4092-b5cd-0db884956395.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/Averi7S",
+    "skill_level": 8,
+    "faceit_elo": 1634
+  },
+  {
+    "player_id": "32ebb801-fb43-4d52-b1c5-2a5ac04bae28",
+    "nickname": "mable",
+    "avatar": "https://distribution.faceit-cdn.net/images/4895cb66-d288-4843-a420-82dcf4b72261.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/mable",
+    "skill_level": 5,
+    "faceit_elo": 1152
+  },
+  {
+    "player_id": "f9b32c60-7c01-4b06-ad4b-02f9aabf876e",
+    "nickname": "x1deee",
+    "avatar": "https://distribution.faceit-cdn.net/images/f3f09b3e-a900-428b-a0eb-600225c254ff.jpeg",
+    "country": "az",
+    "faceit_url": "https://www.faceit.com/{lang}/players/x1deee",
+    "skill_level": 10,
+    "faceit_elo": 2007
+  },
+  {
+    "player_id": "1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d",
+    "nickname": "RuFire",
+    "avatar": "https://assets.faceit-cdn.net/avatars/1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d_1550495996149.png",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/RuFire",
+    "skill_level": 10,
+    "faceit_elo": 2827
+  },
+  {
+    "player_id": "8141490a-df40-42fc-83e2-c821e0378b3e",
+    "nickname": "killswitch07",
+    "avatar": "",
+    "country": "in",
+    "faceit_url": "https://www.faceit.com/{lang}/players/killswitch07",
+    "skill_level": 7,
+    "faceit_elo": 1454
+  },
+  {
+    "player_id": "a6b12e5e-f163-4af2-83d5-4ecd7670b54b",
+    "nickname": "samoletek",
+    "avatar": "https://distribution.faceit-cdn.net/images/4a81a7ec-4cd8-42fd-853e-f979f1265a7d.jpeg",
+    "country": "jp",
+    "faceit_url": "https://www.faceit.com/{lang}/players/samoletek",
+    "skill_level": 6,
+    "faceit_elo": 1265
+  },
+  {
+    "player_id": "aaf97ab0-859c-44a1-b400-ead0c8f649ae",
+    "nickname": "Finnrell",
+    "avatar": "https://assets.faceit-cdn.net/avatars/aaf97ab0-859c-44a1-b400-ead0c8f649ae_1550543144186.png",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/Finnrell",
+    "skill_level": 7,
+    "faceit_elo": 1437
+  },
+  {
+    "player_id": "1078a459-9838-4674-af25-2aaa2d6d48aa",
+    "nickname": "SHANT8",
+    "avatar": "https://distribution.faceit-cdn.net/images/5345ec92-2f03-473c-b57c-61a574b2e245.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/SHANT8",
+    "skill_level": 6,
+    "faceit_elo": 1229
+  },
+  {
+    "player_id": "13eceaa9-1fbd-424a-a54e-667a457c19a5",
+    "nickname": "cpakilla",
+    "avatar": "https://distribution.faceit-cdn.net/images/902ac8d2-ed87-4ebb-a3c4-73f8c67930c0.jpeg",
+    "country": "kz",
+    "faceit_url": "https://www.faceit.com/{lang}/players/cpakilla",
+    "skill_level": 10,
+    "faceit_elo": 2478
+  },
+  {
+    "player_id": "58692da5-d209-4921-8b71-61a80f888af0",
+    "nickname": "Barkone7",
+    "avatar": "https://distribution.faceit-cdn.net/images/eccd61e0-c460-4a5f-9d96-0d4ca4d6f6b7.jpg",
+    "country": "id",
+    "faceit_url": "https://www.faceit.com/{lang}/players/Barkone7",
+    "skill_level": 5,
+    "faceit_elo": 1142
+  },
+  {
+    "player_id": "3029a6ff-9ad0-4b9b-a887-3ef0045a7df2",
+    "nickname": "idieyoung-",
+    "avatar": "https://assets.faceit-cdn.net/avatars/3029a6ff-9ad0-4b9b-a887-3ef0045a7df2_1590177107472.jpg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/idieyoung-",
+    "skill_level": 10,
+    "faceit_elo": 2089
+  },
+  {
+    "player_id": "48a77a44-6bae-41c7-a849-b16494f4a7d2",
+    "nickname": "xs1st",
+    "avatar": "https://distribution.faceit-cdn.net/images/aa4e478f-947c-4743-b75a-4dfb903b8273.jpg",
+    "country": "ru",
+    "faceit_url": "https://www.faceit.com/{lang}/players/xs1st",
+    "skill_level": 9,
+    "faceit_elo": 1850
+  },
+  {
+    "player_id": "9f101250-5639-47ef-b864-f1be6a32748c",
+    "nickname": "artyarik",
+    "avatar": "",
+    "country": "ua",
+    "faceit_url": "https://www.faceit.com/{lang}/players/artyarik",
+    "skill_level": 7,
+    "faceit_elo": 1457
+  }
+]

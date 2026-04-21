@@ -65,7 +65,7 @@ const tasks = new Listr([
 
           const data = await res.json()
           ctx.players.push(mapPlayer(data))
-        } catch (err) {
+        } catch {
           ctx.failed.push(id)
         }
 
