@@ -1,0 +1,36 @@
+<script setup lang="ts">
+import type { Team } from '~~/shared/types'
+
+defineProps<{ team: Team }>()
+</script>
+
+<template>
+  <NuxtLink
+    :to="`/team/${team.id}`"
+    class="group rounded-2xl border border-white/5 bg-[var(--tournament-surface)] hover:border-primary-500/40 hover:bg-[var(--tournament-surface-hover)] transition p-5 flex flex-col gap-4"
+  >
+    <div class="flex items-center gap-4">
+      <TeamLogo
+        :src="team.avatar"
+        :name="team.name"
+        size="lg"
+      />
+      <div class="min-w-0">
+        <h3 class="font-semibold text-white truncate">
+          {{ team.name }}
+        </h3>
+        <p class="text-xs text-zinc-500 mt-0.5">
+          Состав: {{ team.roster.length }} игроков
+        </p>
+      </div>
+    </div>
+    <div class="flex items-center justify-between text-xs text-zinc-400 pt-3 border-t border-white/5">
+      <span>{{ team.matchesPlayed }} матчей</span>
+      <span>
+        <span class="text-emerald-400">{{ team.wins }}W</span>
+        <span class="mx-1.5 text-zinc-600">/</span>
+        <span class="text-rose-400">{{ team.losses }}L</span>
+      </span>
+    </div>
+  </NuxtLink>
+</template>

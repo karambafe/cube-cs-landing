@@ -11,11 +11,26 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  colorMode: {
+    preference: 'dark',
+    fallback: 'dark'
+  },
+
   routeRules: {
-    '/': { prerender: true }
+    '/': { prerender: true },
+    '/match/**': { prerender: true },
+    '/team/**': { prerender: true },
+    '/player/**': { prerender: true }
   },
 
   compatibilityDate: '2025-01-15',
+
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+      failOnError: false
+    }
+  },
 
   eslint: {
     config: {

@@ -4,15 +4,27 @@
 @theme static {
   --font-sans: 'Public Sans', sans-serif;
 
-  --color-green-50: #EFFDF5;
-  --color-green-100: #D9FBE8;
-  --color-green-200: #B3F5D1;
-  --color-green-300: #75EDAE;
-  --color-green-400: #00DC82;
-  --color-green-500: #00C16A;
-  --color-green-600: #00A155;
-  --color-green-700: #007F45;
-  --color-green-800: #016538;
-  --color-green-900: #0A5331;
-  --color-green-950: #052E16;
+  --color-violet-50: #FAF5FF;
+  --color-violet-100: #F3E7FE;
+  --color-violet-200: #E9D1FD;
+  --color-violet-300: #D6AAFB;
+  --color-violet-400: #BD79F6;
+  --color-violet-500: #A148EE;
+  --color-violet-600: #9D2BDE;
+  --color-violet-700: #7E1EBF;
+  --color-violet-800: #671D99;
+  --color-violet-900: #531C7C;
+  --color-violet-950: #370756;
+}
+
+:root {
+  --tournament-surface: #17171C;
+  --tournament-surface-hover: #1F1F26;
+  --tournament-border: rgba(255, 255, 255, 0.06);
+  --tournament-win: #10B981;
+  --tournament-loss: #F43F5E;
+}
+
+html.dark {
+  color-scheme: dark;
 }

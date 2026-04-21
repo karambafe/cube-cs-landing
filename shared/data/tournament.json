@@ -1,0 +1,17 @@
+{
+  "name": "CUBE CS2 Cup",
+  "tagline": "Внутренний CS2-турнир компании CUBE",
+  "cover": "/tournament/cover.jpg",
+  "prizePool": "100 000 ₽",
+  "startDate": "2026-03-01",
+  "endDate": "2026-04-15",
+  "organizers": [
+    {
+      "name": "CUBE",
+      "url": "https://cube.dev",
+      "avatar": "/cube-logo.jpg"
+    }
+  ],
+  "sponsors": [],
+  "streams": []
+}
