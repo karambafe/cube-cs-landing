@@ -4,6 +4,7 @@ export interface InternalTeamRaw {
   team_id: string
   name: string
   leader_id: string
+  avatar_url?: string
 }
 
 export interface Team {

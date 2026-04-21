@@ -31,9 +31,11 @@ function resolveTeamName(internalTeamId: string, internalTeams: InternalTeamRaw[
 
 function mapFaction(faction: RawFaction, internalTeams: InternalTeamRaw[]): MatchTeam {
   const roster = faction.roster.map(p => mapRawPlayer(p, faction.internal_team_id))
-  const leaderId = internalTeams.find(t => t.team_id === faction.internal_team_id)?.leader_id
+  const internalTeam = internalTeams.find(t => t.team_id === faction.internal_team_id)
+  const leaderId = internalTeam?.leader_id
   const leaderPlayer = leaderId ? roster.find(p => p.id === leaderId) : undefined
-  const avatar = leaderPlayer?.avatar
+  const avatar = internalTeam?.avatar_url
+    || leaderPlayer?.avatar
     || roster.find(p => !!p.avatar)?.avatar
     || faction.avatar
     || TEAM_AVATAR_FALLBACK

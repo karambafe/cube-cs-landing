@@ -7,6 +7,7 @@ const TEAM_AVATAR_FALLBACK = '/teams/fallback.svg'
 let cache: Team[] | null = null
 
 function pickAvatar(raw: InternalTeamRaw, matches: Match[]): string {
+  if (raw.avatar_url) return raw.avatar_url
   for (let i = matches.length - 1; i >= 0; i--) {
     const m = matches[i]!
     const side = m.team1.internalTeamId === raw.team_id
