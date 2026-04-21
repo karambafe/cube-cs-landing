@@ -7,19 +7,19 @@ const matchId = computed(() => String(route.params.id))
 const { data: match, error } = await useFetch<Match>(() => `/api/matches/${matchId.value}`)
 
 const SUB_STAGE_LABEL: Record<string, string> = {
-  GROUP_A: 'Группа A',
-  GROUP_B: 'Группа B',
-  SEMI_FINAL: 'Полуфинал',
-  THIRD_PLACE: 'Матч за 3-е место',
-  FINAL: 'Финал'
+  GROUP_A: 'Group A',
+  GROUP_B: 'Group B',
+  SEMI_FINAL: 'Semi-final',
+  THIRD_PLACE: '3rd place match',
+  FINAL: 'Final'
 }
 
 function formatDate(iso: string): string {
-  return new Intl.DateTimeFormat('ru-RU', { day: '2-digit', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
+  return new Intl.DateTimeFormat('en-US', { day: '2-digit', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
 }
 
 useSeoMeta({
-  title: () => match.value ? `${match.value.team1.name} vs ${match.value.team2.name} — CUBE CS2 Cup` : 'Матч'
+  title: () => match.value ? `${match.value.team1.name} vs ${match.value.team2.name} — CUBE CS2 Cup` : 'Match'
 })
 </script>
 
@@ -29,7 +29,7 @@ useSeoMeta({
       v-if="error"
       class="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-rose-200"
     >
-      Матч не найден.
+      Match not found.
     </div>
 
     <template v-else-if="match">
@@ -38,7 +38,7 @@ useSeoMeta({
         class="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-white transition mb-6"
       >
         <UIcon name="i-lucide-arrow-left" />
-        К турниру
+        Back to tournament
       </NuxtLink>
 
       <div class="flex flex-wrap items-center gap-3 mb-4 text-xs text-zinc-500">
@@ -100,14 +100,14 @@ useSeoMeta({
         class="mt-10"
       >
         <h3 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Карты
+          Maps
         </h3>
         <MatchMapsList :maps="match.maps" />
       </section>
 
       <section class="mt-10">
         <h3 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Составы
+          Lineups
         </h3>
         <MatchLineups
           :team1="match.team1"
@@ -124,7 +124,7 @@ useSeoMeta({
           color="primary"
           variant="soft"
         >
-          Открыть на FaceIT
+          Open on FaceIT
         </UButton>
         <UButton
           v-for="(demo, i) in match.demoUrls"

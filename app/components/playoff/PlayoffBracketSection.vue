@@ -14,17 +14,17 @@ defineProps<{ bracket: PlayoffBracket }>()
         Stage 2
       </p>
       <h2 class="text-3xl md:text-4xl font-bold text-white">
-        Плей-офф
+        Playoffs
       </h2>
       <p class="mt-2 text-sm text-zinc-500">
-        Single elimination, все матчи в формате BO3.
+        Single elimination, all matches are BO3.
       </p>
     </header>
 
     <div class="grid gap-10 lg:grid-cols-[1fr_auto_1fr] items-start">
       <div>
         <p class="text-[11px] uppercase tracking-widest text-zinc-500 mb-3">
-          Полуфиналы
+          Semi-finals
         </p>
         <div class="space-y-5">
           <PlayoffBracketMatch
@@ -51,14 +51,14 @@ defineProps<{ bracket: PlayoffBracket }>()
 
       <div>
         <p class="text-[11px] uppercase tracking-widest text-zinc-500 mb-3">
-          Финал
+          Final
         </p>
         <div
           class="rounded-2xl border border-primary-500/30 bg-gradient-to-br from-primary-500/5 to-transparent p-4"
         >
           <PlayoffBracketMatch
             :match="bracket.final"
-            placeholder="Финал ожидается"
+            placeholder="Final pending"
           />
         </div>
       </div>
@@ -66,12 +66,12 @@ defineProps<{ bracket: PlayoffBracket }>()
 
     <div class="mt-10">
       <p class="text-[11px] uppercase tracking-widest text-zinc-500 mb-3">
-        Матч за 3-е место
+        3rd place match
       </p>
       <div class="max-w-md">
         <PlayoffBracketMatch
           :match="bracket.thirdPlace"
-          placeholder="Матч за 3-е место ожидается"
+          placeholder="3rd place match pending"
         />
       </div>
     </div>

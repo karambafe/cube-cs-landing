@@ -7,7 +7,7 @@ useHead({
     { rel: 'icon', href: '/favicon.ico' }
   ],
   htmlAttrs: {
-    lang: 'ru',
+    lang: 'en',
     class: 'dark'
   },
   bodyAttrs: {
@@ -16,7 +16,7 @@ useHead({
 })
 
 const title = 'CUBE CS2 Cup'
-const description = 'Результаты CS2-турнира компании CUBE: группы, плей-офф, команды и матчи.'
+const description = 'CUBE CS2 Cup results: groups, playoffs, teams and matches.'
 
 useSeoMeta({
   title,

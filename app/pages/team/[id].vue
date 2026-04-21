@@ -10,7 +10,7 @@ const { data: matches } = await useFetch<MatchListItem[]>('/api/matches', {
 })
 
 useSeoMeta({
-  title: () => team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Команда'
+  title: () => team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Team'
 })
 </script>
 
@@ -20,7 +20,7 @@ useSeoMeta({
       v-if="error"
       class="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-rose-200"
     >
-      Команда не найдена.
+      Team not found.
     </div>
 
     <template v-else-if="team">
@@ -29,7 +29,7 @@ useSeoMeta({
         class="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-white transition mb-6"
       >
         <UIcon name="i-lucide-arrow-left" />
-        Все команды
+        All teams
       </NuxtLink>
 
       <header class="flex flex-col md:flex-row md:items-center gap-6 mb-10">
@@ -43,7 +43,7 @@ useSeoMeta({
             {{ team.name }}
           </h1>
           <p class="mt-2 text-sm text-zinc-400">
-            {{ team.roster.length }} игроков • {{ team.matchesPlayed }} матчей •
+            {{ team.roster.length }} players • {{ team.matchesPlayed }} matches •
             <span class="text-emerald-400">{{ team.wins }}W</span>
             <span class="mx-1 text-zinc-600">/</span>
             <span class="text-rose-400">{{ team.losses }}L</span>
@@ -53,7 +53,7 @@ useSeoMeta({
 
       <section class="mb-10">
         <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Состав
+          Roster
         </h2>
         <TeamRoster
           :roster="team.roster"
@@ -63,7 +63,7 @@ useSeoMeta({
 
       <section v-if="matches?.length">
         <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Матчи
+          Matches
         </h2>
         <div class="space-y-2">
           <MatchCard

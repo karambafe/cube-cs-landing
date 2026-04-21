@@ -20,12 +20,12 @@ defineProps<{ team: Team }>()
           {{ team.name }}
         </h3>
         <p class="text-xs text-zinc-500 mt-0.5">
-          Состав: {{ team.roster.length }} игроков
+          Roster: {{ team.roster.length }} players
         </p>
       </div>
     </div>
     <div class="flex items-center justify-between text-xs text-zinc-400 pt-3 border-t border-white/5">
-      <span>{{ team.matchesPlayed }} матчей</span>
+      <span>{{ team.matchesPlayed }} matches</span>
       <span>
         <span class="text-emerald-400">{{ team.wins }}W</span>
         <span class="mx-1.5 text-zinc-600">/</span>

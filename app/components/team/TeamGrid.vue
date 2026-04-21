@@ -14,7 +14,7 @@ defineProps<{ teams: Team[] }>()
         Participants
       </p>
       <h2 class="text-3xl md:text-4xl font-bold text-white">
-        Команды
+        Teams
       </h2>
     </header>
     <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

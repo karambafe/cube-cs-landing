@@ -4,8 +4,8 @@ import type { GroupTable } from '~~/shared/types'
 defineProps<{ group: GroupTable }>()
 
 const GROUP_LABEL: Record<string, string> = {
-  GROUP_A: 'Группа A',
-  GROUP_B: 'Группа B'
+  GROUP_A: 'Group A',
+  GROUP_B: 'Group B'
 }
 </script>
 
@@ -16,7 +16,7 @@ const GROUP_LABEL: Record<string, string> = {
         {{ GROUP_LABEL[group.id] ?? group.id }}
       </h3>
       <span class="text-[10px] uppercase tracking-widest text-zinc-500">
-        Топ-2 → плей-офф
+        Top 2 → playoffs
       </span>
     </header>
     <table class="w-full text-sm">
@@ -26,22 +26,22 @@ const GROUP_LABEL: Record<string, string> = {
             #
           </th>
           <th class="text-left px-2 py-2 font-medium">
-            Команда
+            Team
           </th>
           <th class="text-right px-2 py-2 font-medium w-10">
-            И
+            P
           </th>
           <th class="text-right px-2 py-2 font-medium w-10">
-            В
+            W
           </th>
           <th class="text-right px-2 py-2 font-medium w-10">
-            П
+            L
           </th>
           <th class="text-right px-2 py-2 font-medium w-20">
-            Раунды
+            Rounds
           </th>
           <th class="text-right px-5 py-2 font-medium w-12">
-            О
+            Pts
           </th>
         </tr>
       </thead>

@@ -7,7 +7,7 @@ defineProps<{ sponsors: Sponsor[] }>()
 <template>
   <div>
     <p class="text-xs uppercase tracking-[0.25em] text-zinc-500 mb-4">
-      Спонсоры
+      Sponsors
     </p>
     <div class="flex flex-wrap items-center gap-8">
       <NuxtLink

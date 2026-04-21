@@ -69,6 +69,6 @@ const team2Won = computed(() => props.match?.winner === 'team2')
     v-else
     class="rounded-lg border border-dashed border-white/10 bg-[var(--tournament-surface)] px-3 py-8 text-center text-xs text-zinc-500"
   >
-    {{ placeholder ?? 'Ожидается матч' }}
+    {{ placeholder ?? 'Match pending' }}
   </div>
 </template>

@@ -30,11 +30,11 @@ const matchesByGroup = computed(() => {
           Stage 1
         </p>
         <h2 class="text-3xl md:text-4xl font-bold text-white">
-          Групповой этап
+          Group Stage
         </h2>
       </div>
       <p class="hidden md:block text-sm text-zinc-500 max-w-sm text-right">
-        Round-robin BO1. Первые 2 команды каждой группы проходят в плей-офф.
+        Round-robin BO1. Top 2 teams from each group advance to playoffs.
       </p>
     </header>
 
@@ -48,7 +48,7 @@ const matchesByGroup = computed(() => {
 
         <div>
           <p class="text-[11px] uppercase tracking-widest text-zinc-500 mb-2 px-1">
-            Матчи
+            Matches
           </p>
           <div class="space-y-2">
             <MatchCard

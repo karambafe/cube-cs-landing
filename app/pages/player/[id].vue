@@ -15,7 +15,7 @@ if (player.value) {
 }
 
 useSeoMeta({
-  title: () => player.value ? `${player.value.nickname} — CUBE CS2 Cup` : 'Игрок'
+  title: () => player.value ? `${player.value.nickname} — CUBE CS2 Cup` : 'Player'
 })
 </script>
 
@@ -25,7 +25,7 @@ useSeoMeta({
       v-if="error"
       class="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-rose-200"
     >
-      Игрок не найден.
+      Player not found.
     </div>
 
     <template v-else-if="player">
@@ -34,7 +34,7 @@ useSeoMeta({
         class="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-white transition mb-6"
       >
         <UIcon name="i-lucide-arrow-left" />
-        Назад
+        Back
       </NuxtLink>
 
       <header class="flex flex-col md:flex-row md:items-center gap-6 mb-10">
@@ -64,7 +64,7 @@ useSeoMeta({
 
       <section v-if="matches?.length">
         <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Матчи на турнире
+          Tournament matches
         </h2>
         <div class="space-y-2">
           <MatchCard
