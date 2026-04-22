@@ -49,21 +49,8 @@ export interface RawDetailedResult {
 }
 
 export interface RawVoting {
-  voted_entity_types?: string[];
   map?: {
     pick?: string[];
-    entities?: Array<{
-      name: string;
-      class_name: string;
-      game_map_id: string;
-      guid: string;
-      image_lg: string;
-      image_sm: string;
-    }>;
-  };
-  location?: {
-    pick?: string[];
-    entities?: Array<Record<string, unknown>>;
   };
 }
 

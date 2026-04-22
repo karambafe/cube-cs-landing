@@ -136,79 +136,7 @@
     },
     "voting": {
       "map": {
-        "entities": [
-          {
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2"
-          },
-          {
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg"
-          },
-          {
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient"
-          },
-          {
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg"
-          }
-        ],
         "pick": ["de_nuke"]
-      },
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ],
-        "pick": ["Singapore"]
       }
     },
     "calculate_elo": false,
@@ -389,79 +317,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "pick": ["Singapore"],
-        "entities": [
-          {
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212"
-          }
-        ]
-      },
       "map": {
-        "entities": [
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg"
-          },
-          {
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg"
-          },
-          {
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg"
-          },
-          {
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg"
-          },
-          {
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis"
-          }
-        ],
         "pick": ["de_dust2"]
       }
     },
@@ -643,79 +499,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ],
         "pick": ["de_dust2"]
       }
     },
@@ -897,78 +681,7 @@
       }
     },
     "voting": {
-      "location": {
-        "entities": [
-          {
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2"
-          },
-          {
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg"
-          },
-          {
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass"
-          },
-          {
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg"
-          },
-          {
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
-          },
-          {
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis"
-          }
-        ],
         "pick": ["de_overpass"]
       },
       "voted_entity_types": ["location", "map"]
@@ -1152,79 +865,7 @@
     },
     "voting": {
       "map": {
-        "entities": [
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient"
-          },
-          {
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno"
-          },
-          {
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis"
-          }
-        ],
         "pick": ["de_ancient"]
-      },
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
       }
     },
     "calculate_elo": false,
@@ -1405,79 +1046,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ],
         "pick": ["de_nuke"]
       }
     },
@@ -1659,79 +1228,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore",
-            "class_name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg"
-          },
-          {
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass"
-          },
-          {
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient"
-          },
-          {
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno"
-          },
-          {
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis"
-          }
-        ],
         "pick": ["de_dust2"]
       }
     },
@@ -1914,79 +1411,7 @@
     },
     "voting": {
       "map": {
-        "pick": ["de_ancient"],
-        "entities": [
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg"
-          },
-          {
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ]
-      },
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
+        "pick": ["de_ancient"]
       }
     },
     "calculate_elo": false,
@@ -2168,79 +1593,7 @@
     },
     "voting": {
       "map": {
-        "entities": [
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg"
-          },
-          {
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass"
-          },
-          {
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno"
-          },
-          {
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg"
-          }
-        ],
         "pick": ["de_dust2"]
-      },
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
       }
     },
     "calculate_elo": false,
@@ -2421,81 +1774,9 @@
       }
     },
     "voting": {
-      "location": {
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "pick": ["de_dust2"],
-        "entities": [
-          {
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient"
-          },
-          {
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ]
-      },
-      "voted_entity_types": ["location", "map"]
+        "pick": ["de_dust2"]
+      }
     },
     "calculate_elo": false,
     "configured_at": 1776571252,
@@ -2675,79 +1956,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2"
-          },
-          {
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage"
-          },
-          {
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke"
-          },
-          {
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno"
-          },
-          {
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg"
-          }
-        ],
         "pick": ["de_nuke"]
       }
     },
@@ -2929,79 +2138,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg"
-          },
-          {
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass"
-          },
-          {
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient"
-          },
-          {
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg"
-          }
-        ],
         "pick": ["de_overpass"]
       }
     },
@@ -3183,79 +2320,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore",
-            "class_name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2"
-          },
-          {
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage"
-          },
-          {
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "name": "Inferno",
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ],
         "pick": ["de_dust2", "de_inferno", "de_nuke"]
       }
     },
@@ -3477,79 +2542,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage"
-          },
-          {
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke"
-          },
-          {
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass"
-          },
-          {
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient"
-          },
-          {
-            "class_name": "de_inferno",
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno"
-          },
-          {
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis"
-          }
-        ],
         "pick": ["de_ancient", "de_overpass", "de_nuke"]
       }
     },
@@ -3771,80 +2764,8 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "pick": ["Singapore"],
-        "entities": [
-          {
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore",
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55"
-          }
-        ]
-      },
       "map": {
-        "pick": ["de_nuke", "de_anubis", "de_mirage"],
-        "entities": [
-          {
-            "game_map_id": "de_dust2",
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2"
-          },
-          {
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage",
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage"
-          },
-          {
-            "game_map_id": "de_nuke",
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke"
-          },
-          {
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg",
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass"
-          },
-          {
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient"
-          },
-          {
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno"
-          },
-          {
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis",
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis"
-          }
-        ]
+        "pick": ["de_nuke", "de_anubis", "de_mirage"]
       }
     },
     "calculate_elo": false,
@@ -4065,79 +2986,7 @@
       }
     },
     "voting": {
-      "voted_entity_types": ["location", "map"],
-      "location": {
-        "entities": [
-          {
-            "image_lg": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=428&height=212",
-            "image_sm": "https://distribution.faceit-cdn.net/images/flags/v1/sg.jpg?width=110&height=55",
-            "name": "Singapore",
-            "class_name": "Singapore",
-            "game_location_id": "Singapore",
-            "guid": "Singapore"
-          }
-        ],
-        "pick": ["Singapore"]
-      },
       "map": {
-        "entities": [
-          {
-            "guid": "de_dust2",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7c17caa9-64a6-4496-8a0b-885e0f038d79_1695819126962.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/adf58ac6-b0f3-40e9-87ef-0af23fc60918_1695819116078.jpeg",
-            "name": "Dust2",
-            "class_name": "de_dust2",
-            "game_map_id": "de_dust2"
-          },
-          {
-            "class_name": "de_mirage",
-            "game_map_id": "de_mirage",
-            "guid": "de_mirage",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7fb7d725-e44d-4e3c-b557-e1d19b260ab8_1695819144685.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/796b5b23-41e4-4387-a4a9-0d28c1c57456_1695819136505.jpeg",
-            "name": "Mirage"
-          },
-          {
-            "guid": "de_nuke",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/7197a969-81e4-4fef-8764-55f46c7cec6e_1695819158849.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/15ff938d-a70d-4d0b-9bf9-6be215cdb193_1695819151395.jpeg",
-            "name": "Nuke",
-            "class_name": "de_nuke",
-            "game_map_id": "de_nuke"
-          },
-          {
-            "name": "Overpass",
-            "class_name": "de_overpass",
-            "game_map_id": "de_overpass",
-            "guid": "de_overpass",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/058c4eb3-dac4-441c-a810-70afa0f3022c_1695819170133.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/6d7e8e7f-f136-49f3-a4ca-a9afffbe8022_1695819165013.jpeg"
-          },
-          {
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a7d193ca-9498-4546-bf7b-da33e3e429a5_1695819186093.jpeg",
-            "name": "Ancient",
-            "class_name": "de_ancient",
-            "game_map_id": "de_ancient",
-            "guid": "de_ancient",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/5b844241-5b15-45bf-a304-ad6df63b5ce5_1695819190976.jpeg"
-          },
-          {
-            "game_map_id": "de_inferno",
-            "guid": "de_inferno",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/993380de-bb5b-4aa1-ada9-a0c1741dc475_1695819220797.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/a2cb95be-1a3f-49f3-a5fa-a02503d02086_1695819214782.jpeg",
-            "name": "Inferno",
-            "class_name": "de_inferno"
-          },
-          {
-            "class_name": "de_anubis",
-            "game_map_id": "de_anubis",
-            "guid": "de_anubis",
-            "image_lg": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/31f01daf-e531-43cf-b949-c094ebc9b3ea_1695819235255.jpeg",
-            "image_sm": "https://assets.faceit-cdn.net/third_party/games/ce652bd4-0abb-4c90-9936-1133965ca38b/assets/votables/847a46ed-fbcc-4347-a64a-bc2d6a24be89_1695819226252.jpeg",
-            "name": "Anubis"
-          }
-        ],
         "pick": ["de_ancient", "de_overpass", "de_mirage"]
       }
     },
