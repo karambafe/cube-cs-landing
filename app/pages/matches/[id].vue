@@ -59,20 +59,22 @@ useSeoMeta({
       </div>
 
       <div
-        class="rounded-2xl border border-white/5 bg-[var(--tournament-surface)] p-8 grid grid-cols-[1fr_auto_1fr] items-center gap-6"
+        class="rounded-2xl border border-white/5 bg-[var(--tournament-surface)] p-4 md:p-8 grid grid-cols-[1fr_auto_1fr] items-center gap-2 md:gap-6"
       >
         <NuxtLink
           :to="`/team/${match.team1.internalTeamId}`"
-          class="flex flex-col items-center text-center gap-3 hover:text-primary-300 transition"
+          class="flex flex-col items-center text-center gap-2 md:gap-3 hover:text-primary-300 transition"
           :class="match.winner === 'team1' ? '' : 'opacity-70'"
         >
           <TeamLogo :src="match.team1.avatar" :name="match.team1.name" size="xl" />
-          <h2 class="text-xl font-bold text-white">
+          <h2 class="text-sm md:text-xl font-bold text-white truncate w-full">
             {{ match.team1.name }}
           </h2>
         </NuxtLink>
 
-        <div class="flex items-center gap-4 font-mono tabular-nums text-5xl md:text-6xl font-bold">
+        <div
+          class="flex items-center gap-2 md:gap-4 font-mono tabular-nums text-3xl md:text-5xl lg:text-6xl font-bold"
+        >
           <span :class="match.winner === 'team1' ? 'text-emerald-400' : 'text-zinc-600'">
             {{ match.score.team1 }}
           </span>
@@ -84,11 +86,11 @@ useSeoMeta({
 
         <NuxtLink
           :to="`/team/${match.team2.internalTeamId}`"
-          class="flex flex-col items-center text-center gap-3 hover:text-primary-300 transition"
+          class="flex flex-col items-center text-center gap-2 md:gap-3 hover:text-primary-300 transition"
           :class="match.winner === 'team2' ? '' : 'opacity-70'"
         >
           <TeamLogo :src="match.team2.avatar" :name="match.team2.name" size="xl" />
-          <h2 class="text-xl font-bold text-white">
+          <h2 class="text-sm md:text-xl font-bold text-white truncate w-full">
             {{ match.team2.name }}
           </h2>
         </NuxtLink>

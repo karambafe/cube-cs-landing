@@ -9,9 +9,9 @@ defineProps<{ maps: MapResult[] }>();
     <div
       v-for="(map, i) in maps"
       :key="`${map.map}-${i}`"
-      class="rounded-xl border border-white/5 bg-[var(--tournament-surface)] flex items-center overflow-hidden gap-4 pr-5"
+      class="rounded-xl border border-white/5 bg-[var(--tournament-surface)] flex items-center overflow-hidden gap-3 md:gap-4 pr-3 md:pr-5"
     >
-      <div class="relative w-28 h-16 shrink-0 overflow-hidden">
+      <div class="relative w-20 md:w-28 h-14 md:h-16 shrink-0 overflow-hidden">
         <img
           v-if="map.imageLg"
           :src="map.imageLg"
