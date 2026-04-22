@@ -26,6 +26,9 @@ useSeoMeta({
   description,
   ogTitle: title,
   ogDescription: description,
+  ogImage: '/share-image.jpg',
+  twitterCard: 'summary_large_image',
+  twitterImage: '/share-image.jpg',
 });
 </script>
 
