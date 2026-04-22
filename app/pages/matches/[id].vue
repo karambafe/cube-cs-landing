@@ -5,9 +5,12 @@ const route = useRoute();
 const matchId = computed(() => String(route.params.id));
 
 const { data: match, error } = await useFetch<Match>(() => `/api/matches/${matchId.value}`);
-const { data: stats } = await useFetch<MatchStats | null>(() => `/api/matches/${matchId.value}/stats`, {
-  default: (): null => null,
-});
+const { data: stats } = await useFetch<MatchStats | null>(
+  () => `/api/matches/${matchId.value}/stats`,
+  {
+    default: (): null => null,
+  },
+);
 
 const SUB_STAGE_LABEL: Record<string, string> = {
   GROUP_A: 'Group A',
@@ -98,7 +101,12 @@ useSeoMeta({
 
       <section v-if="stats" class="mt-10">
         <h3 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">Statistics</h3>
-        <MatchStats :stats="stats!" :team1="match.team1" :team2="match.team2" :best-of="match.bestOf" />
+        <MatchStats
+          :stats="stats!"
+          :team1="match.team1"
+          :team2="match.team2"
+          :best-of="match.bestOf"
+        />
       </section>
 
       <div v-if="match.faceitUrl" class="mt-10 flex flex-wrap gap-3">

@@ -1,5 +1,11 @@
 <script setup lang="ts">
-import type { Match, MatchStats, MatchStatsPlayer, MatchStatsTeam, MatchTeam, Player } from '~~/shared/types';
+import type {
+  MatchStats,
+  MatchStatsPlayer,
+  MatchStatsTeam,
+  MatchTeam,
+  Player,
+} from '~~/shared/types';
 
 const props = defineProps<{
   stats: MatchStats;
@@ -57,7 +63,9 @@ function sortedPlayers(players: MatchStatsPlayer[]) {
 }
 
 function teamAvg(statsTeam: MatchStatsTeam): { elo: number; skillLevel: number } | null {
-  const known = statsTeam.players.map(p => playerMap.value.get(p.playerId)).filter(Boolean) as Player[];
+  const known = statsTeam.players
+    .map(p => playerMap.value.get(p.playerId))
+    .filter(Boolean) as Player[];
   if (!known.length) return null;
   const avgElo = Math.round(known.reduce((s, p) => s + p.faceitElo, 0) / known.length);
   const avgLevel = Math.round(known.reduce((s, p) => s + p.skillLevel, 0) / known.length);
@@ -116,15 +124,17 @@ function statValues(p: MatchStatsPlayer) {
           <div v-if="teamAvg(statsTeam)" class="ml-auto flex items-center gap-2 shrink-0">
             <span class="text-xs text-zinc-500">Team avg</span>
             <FaceitSkillBadge :level="teamAvg(statsTeam)!.skillLevel" :size="22" />
-            <span class="text-sm text-zinc-400 tabular-nums">{{ teamAvg(statsTeam)!.elo.toLocaleString() }}</span>
+            <span class="text-sm text-zinc-400 tabular-nums">{{
+              teamAvg(statsTeam)!.elo.toLocaleString()
+            }}</span>
           </div>
         </div>
 
         <div class="overflow-x-auto">
-          <table class="w-full text-sm" style="table-layout: fixed;">
+          <table class="w-full text-sm" style="table-layout: fixed">
             <colgroup>
-              <col style="width: 260px;" />
-              <col v-for="col in COLS" :key="col" style="width: 68px;" />
+              <col style="width: 260px" />
+              <col v-for="col in COLS" :key="col" style="width: 68px" />
             </colgroup>
             <thead>
               <tr class="text-zinc-500 border-b border-white/5">

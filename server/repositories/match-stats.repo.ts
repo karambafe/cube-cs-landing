@@ -1,5 +1,9 @@
 import { getRawMatchStats } from '../utils/data-source';
-import type { RawMatchStatsEntry, RawMatchStatsTeam, RawMatchStatsPlayer } from '../utils/data-source';
+import type {
+  RawMatchStatsEntry,
+  RawMatchStatsTeam,
+  RawMatchStatsPlayer,
+} from '../utils/data-source';
 import type { MatchStats, MatchStatsMap, MatchStatsPlayer } from '~~/shared/types';
 
 let cache: Map<string, MatchStats> | null = null;
