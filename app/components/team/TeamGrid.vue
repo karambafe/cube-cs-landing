@@ -7,7 +7,7 @@ defineProps<{ teams: Team[] }>();
 <template>
   <section id="teams" class="max-w-7xl mx-auto px-6 py-10 md:py-14">
     <header class="mb-10">
-      <p class="text-xs uppercase tracking-[0.3em] text-primary-400 mb-2">Participants</p>
+      <p class="text-sm uppercase text-primary-400 mb-2" style="font-family: 'TT Squares Condensed', sans-serif; font-weight: 700; letter-spacing: 0.2em;">Participants</p>
       <h2 class="text-3xl md:text-4xl font-bold text-white">Teams</h2>
     </header>
     <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
