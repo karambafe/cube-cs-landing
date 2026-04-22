@@ -5,6 +5,7 @@ export interface InternalTeamRaw {
   name: string;
   leader_id: string;
   avatar_url?: string;
+  result?: string;
 }
 
 export interface Team {
@@ -16,4 +17,5 @@ export interface Team {
   matchesPlayed: number;
   wins: number;
   losses: number;
+  result: string;
 }

@@ -73,6 +73,10 @@ function computeRecord(
   return { played, wins, losses };
 }
 
+function resultSortKey(result: string): number {
+  return parseInt(result.split('-')[0] ?? '999') || 999;
+}
+
 function buildTeam(raw: InternalTeamRaw, matches: Match[]): Team {
   const roster = aggregateRoster(raw.team_id, matches);
   const record = computeRecord(raw.team_id, matches);
@@ -85,6 +89,7 @@ function buildTeam(raw: InternalTeamRaw, matches: Match[]): Team {
     matchesPlayed: record.played,
     wins: record.wins,
     losses: record.losses,
+    result: raw.result ?? '',
   };
 }
 
@@ -92,7 +97,9 @@ function loadAll(): Team[] {
   if (cache) return cache;
   const rawTeams = getInternalTeams();
   const matches = allMatches();
-  cache = rawTeams.map(raw => buildTeam(raw, matches));
+  cache = rawTeams
+    .map(raw => buildTeam(raw, matches))
+    .sort((a, b) => resultSortKey(a.result) - resultSortKey(b.result));
   return cache;
 }
 

@@ -1,7 +1,27 @@
 <script setup lang="ts">
 import type { Team } from '~~/shared/types';
 
-defineProps<{ team: Team }>();
+const props = defineProps<{ team: Team }>();
+
+const teamAvg = computed(() => {
+  const known = props.team.roster.filter(p => p.faceitElo > 0);
+  if (!known.length) return null;
+  return {
+    elo: Math.round(known.reduce((s, p) => s + p.faceitElo, 0) / known.length),
+    skillLevel: Math.round(known.reduce((s, p) => s + p.skillLevel, 0) / known.length),
+  };
+});
+
+const resultBadge = computed(() => {
+  const r = props.team.result;
+  if (!r) return null;
+  const first = parseInt(r.split('-')[0] ?? '');
+  if (first === 1) return { type: 'trophy' as const, color: 'text-amber-400', label: '1ST' };
+  if (first === 2) return { type: 'trophy' as const, color: 'text-zinc-300', label: '2ND' };
+  if (first === 3) return { type: 'trophy' as const, color: 'text-amber-700', label: '3RD' };
+  const label = r.includes('-') ? `${r}TH` : `${r}TH`;
+  return { type: 'text' as const, color: 'text-zinc-500', label };
+});
 </script>
 
 <template>
@@ -11,11 +31,28 @@ defineProps<{ team: Team }>();
   >
     <div class="flex items-center gap-4">
       <TeamLogo :src="team.avatar" :name="team.name" size="lg" />
-      <div class="min-w-0">
-        <h3 class="font-semibold text-white truncate">
-          {{ team.name }}
-        </h3>
-        <p class="text-xs text-zinc-500 mt-0.5">Roster: {{ team.roster.length }} players</p>
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="font-semibold text-white truncate">
+            {{ team.name }}
+          </h3>
+          <div v-if="resultBadge" class="flex items-center gap-1 shrink-0">
+            <UIcon
+              v-if="resultBadge.type === 'trophy'"
+              name="i-lucide-trophy"
+              class="size-4"
+              :class="resultBadge.color"
+            />
+            <span class="text-xs font-semibold" :class="resultBadge.color">
+              {{ resultBadge.label }}
+            </span>
+          </div>
+        </div>
+        <div v-if="teamAvg" class="flex items-center gap-1.5 mt-0.5">
+          <span class="text-xs text-zinc-500">Team avg</span>
+          <FaceitSkillBadge :level="teamAvg.skillLevel" :size="18" />
+          <span class="text-xs text-zinc-400 tabular-nums">{{ teamAvg.elo.toLocaleString() }}</span>
+        </div>
       </div>
     </div>
 
