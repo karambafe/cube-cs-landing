@@ -30,8 +30,8 @@ const items = computed<NavigationMenuItem[]>(() => [
   >
     <template #left>
       <NuxtLink to="/" class="flex items-center gap-3 font-semibold text-white">
-        <img src="/cube-logo.jpg" alt="CUBE" class="size-8 rounded-md" />
-        <span class="tracking-wide">CUBE <span class="text-primary-400">CS2</span> Cup</span>
+        <img src="/cube-logo.svg" alt="CUBE" class="h-5 w-auto" />
+        <span class="uppercase text-white" style="font-family: 'TT Squares Condensed', sans-serif; font-weight: 700; font-size: 1.25rem;">CS2 Cup</span>
       </NuxtLink>
     </template>
 
