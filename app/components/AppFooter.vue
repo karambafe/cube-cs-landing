@@ -6,7 +6,7 @@ const year = new Date().getFullYear();
   <UFooter :ui="{ root: 'border-t border-[var(--tournament-border)] bg-zinc-950/60' }">
     <template #left>
       <p class="text-sm text-zinc-400">
-        © {{ year }} CUBE. All matches from the company CS2 tournament.
+        © {{ year }} CUBE
       </p>
     </template>
     <template #right>
