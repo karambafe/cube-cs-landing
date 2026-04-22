@@ -17,8 +17,8 @@ useHead({
   },
 });
 
-const title = 'CUBE CS2 Cup';
-const description = 'CUBE CS2 Cup results: groups, playoffs, teams and matches.';
+const title = 'CUBE CS2 Cup — The Biggest CS2 Offline Tournament in Bali';
+const description = 'CUBE CS2 Cup: the biggest CS2 offline tournament in Bali. 40 players, 10 000 000 IDR prize pool. Groups, playoffs, teams and match results.';
 
 useSeoMeta({
   title,
