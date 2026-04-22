@@ -3,8 +3,37 @@ import teamsJson from '~~/shared/data/internal_teams.json';
 import tournamentJson from '~~/shared/data/tournament.json';
 import playersJson from '~~/shared/data/players.json';
 import mapsJson from '~~/shared/data/maps.json';
+import matchStatsJson from '~~/shared/data/match_stats.json';
 import type { RawMatch, RawMapInfo } from '~~/shared/types/raw-faceit';
 import type { InternalTeamRaw, TournamentInfo } from '~~/shared/types';
+
+export interface RawMatchStatsEntry {
+  match_id: string;
+  rounds: RawMatchStatsRound[];
+}
+
+export interface RawMatchStatsRound {
+  match_id: string;
+  match_round: string;
+  round_stats: {
+    Map: string;
+    Rounds: string;
+    Score: string;
+    Winner: string;
+  };
+  teams: RawMatchStatsTeam[];
+}
+
+export interface RawMatchStatsTeam {
+  team_id: string;
+  players: RawMatchStatsPlayer[];
+}
+
+export interface RawMatchStatsPlayer {
+  player_id: string;
+  nickname: string;
+  player_stats: Record<string, string>;
+}
 
 interface PlayerMeta {
   skillLevel: number;
@@ -34,6 +63,10 @@ export function getMapsInfoMap(): Map<string, RawMapInfo> {
   }
   mapsInfoCache = map;
   return map;
+}
+
+export function getRawMatchStats(): RawMatchStatsEntry[] {
+  return matchStatsJson as unknown as RawMatchStatsEntry[];
 }
 
 export function getPlayersMetaMap(): Map<string, PlayerMeta> {
