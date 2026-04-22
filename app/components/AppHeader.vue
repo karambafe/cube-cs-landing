@@ -1,9 +1,30 @@
 <script setup lang="ts">
-const links = [
-  { label: 'Groups', to: '/#groups' },
-  { label: 'Playoffs', to: '/#playoffs' },
-  { label: 'Teams', to: '/#teams' },
-];
+import type { NavigationMenuItem } from '@nuxt/ui';
+
+const route = useRoute();
+
+const items = computed<NavigationMenuItem[]>(() => [
+  {
+    label: 'Groups',
+    to: '/#groups',
+    active: route.fullPath.includes('#groups'),
+  },
+  {
+    label: 'Playoffs',
+    to: '/#playoffs',
+    active: route.fullPath.includes('#playoffs'),
+  },
+  {
+    label: 'Matches',
+    to: '/matches',
+    active: route.path.startsWith('/matches'),
+  },
+  {
+    label: 'Teams',
+    to: '/#teams',
+    active: route.fullPath.includes('#teams'),
+  },
+]);
 </script>
 
 <template>
@@ -20,28 +41,14 @@ const links = [
     </template>
 
     <template #right>
-      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
-        <NuxtLink
-          v-for="link in links"
-          :key="link.to"
-          :to="link.to"
-          class="hover:text-white transition"
-        >
-          {{ link.label }}
-        </NuxtLink>
+      <nav class="hidden md:flex">
+        <UNavigationMenu :items="items" />
       </nav>
     </template>
 
     <template #body>
-      <nav class="flex flex-col gap-3 text-sm text-zinc-300">
-        <NuxtLink
-          v-for="link in links"
-          :key="link.to"
-          :to="link.to"
-          class="hover:text-white transition"
-        >
-          {{ link.label }}
-        </NuxtLink>
+      <nav>
+        <UNavigationMenu :items="items" orientation="vertical" class="-mx-2.5" />
       </nav>
     </template>
   </UHeader>
