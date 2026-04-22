@@ -15,18 +15,35 @@ const team1Won = computed(() => props.match.winner === 'team1')
 const team2Won = computed(() => props.match.winner === 'team2')
 const hasResult = computed(() => props.match.status === 'FINISHED' && props.match.winner)
 
+const perspectiveSide = computed(() => {
+  if (!props.perspectiveTeamId) return null
+  return props.match.team1.internalTeamId === props.perspectiveTeamId ? 'team1' : 'team2'
+})
+
 const perspectiveWon = computed(() => {
-  if (!props.perspectiveTeamId || !hasResult.value) return null
-  const side = props.match.team1.internalTeamId === props.perspectiveTeamId ? 'team1' : 'team2'
-  return props.match.winner === side
+  if (!perspectiveSide.value || !hasResult.value) return null
+  return props.match.winner === perspectiveSide.value
+})
+
+const team1ScoreClass = computed(() => {
+  if (perspectiveWon.value === false) {
+    return perspectiveSide.value === 'team1' ? 'text-rose-400 font-bold' : 'text-zinc-500'
+  }
+  return team1Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500'
+})
+
+const team2ScoreClass = computed(() => {
+  if (perspectiveWon.value === false) {
+    return perspectiveSide.value === 'team2' ? 'text-rose-400 font-bold' : 'text-zinc-500'
+  }
+  return team2Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500'
 })
 </script>
 
 <template>
   <NuxtLink
     :to="`/match/${match.id}`"
-    class="group block rounded-xl border bg-[var(--tournament-surface)] hover:bg-[var(--tournament-surface-hover)] transition"
-    :class="perspectiveWon === true ? 'border-emerald-500/50 hover:border-primary-500/40' : perspectiveWon === false ? 'border-rose-500/50 hover:border-primary-500/40' : 'border-white/5 hover:border-primary-500/40'"
+    class="group block rounded-xl border border-white/5 bg-[var(--tournament-surface)] hover:bg-[var(--tournament-surface-hover)] hover:border-primary-500/40 transition"
   >
     <div class="px-4 py-3 flex items-center gap-4">
       <div class="flex-1 min-w-0 space-y-2">
@@ -45,7 +62,7 @@ const perspectiveWon = computed(() => {
           <span
             v-if="hasResult"
             class="ml-auto font-mono tabular-nums text-base"
-            :class="team1Won ? 'text-emerald-400 font-bold' : 'text-zinc-500'"
+            :class="team1ScoreClass"
           >
             {{ match.score.team1 }}
           </span>
@@ -65,7 +82,7 @@ const perspectiveWon = computed(() => {
           <span
             v-if="hasResult"
             class="ml-auto font-mono tabular-nums text-base"
-            :class="team2Won ? 'text-emerald-400 font-bold' : 'text-zinc-500'"
+            :class="team2ScoreClass"
           >
             {{ match.score.team2 }}
           </span>
