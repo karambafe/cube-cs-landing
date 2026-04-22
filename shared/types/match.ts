@@ -16,6 +16,8 @@ export interface MatchTeam {
 export interface MapResult {
   map: string;
   mapName: string;
+  imageSm: string;
+  imageLg: string;
   team1Score: number;
   team2Score: number;
   winner: TeamSide;

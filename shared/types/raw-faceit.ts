@@ -1,3 +1,12 @@
+export interface RawMapInfo {
+  game_map_id: string;
+  guid: string;
+  class_name: string;
+  name: string;
+  image_sm: string;
+  image_lg: string;
+}
+
 export interface RawPlayer {
   player_id: string;
   nickname: string;

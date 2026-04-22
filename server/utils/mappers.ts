@@ -8,7 +8,7 @@ import type {
   InternalTeamRaw,
   TeamSide,
 } from '~~/shared/types';
-import type { RawFaction, RawMatch, RawPlayer } from '~~/shared/types/raw-faceit';
+import type { RawFaction, RawMatch, RawMapInfo, RawPlayer } from '~~/shared/types/raw-faceit';
 
 const TEAM_AVATAR_FALLBACK = '/teams/fallback.svg';
 
@@ -55,16 +55,19 @@ function mapFaction(faction: RawFaction, internalTeams: InternalTeamRaw[]): Matc
   };
 }
 
-function mapMaps(raw: RawMatch): MapResult[] {
+function mapMaps(raw: RawMatch, mapsInfoMap: Map<string, RawMapInfo>): MapResult[] {
   const picks = raw.voting?.map?.pick ?? [];
   return raw.detailed_results.map((detail, i) => {
     const mapId = picks[i] ?? 'unknown';
+    const mapInfo = mapsInfoMap.get(mapId);
     const team1Score = detail.factions.faction1.score;
     const team2Score = detail.factions.faction2.score;
     const winner: TeamSide = detail.winner === 'faction1' ? 'team1' : 'team2';
     return {
       map: mapId,
-      mapName: formatMapName(mapId),
+      mapName: mapInfo?.name ?? formatMapName(mapId),
+      imageSm: mapInfo?.image_sm ?? '',
+      imageLg: mapInfo?.image_lg ?? '',
       team1Score,
       team2Score,
       winner,
@@ -95,7 +98,11 @@ function mapScore(raw: RawMatch): { team1: number; team2: number } {
   return { team1, team2 };
 }
 
-export function mapRawMatch(raw: RawMatch, internalTeams: InternalTeamRaw[]): Match {
+export function mapRawMatch(
+  raw: RawMatch,
+  internalTeams: InternalTeamRaw[],
+  mapsInfoMap: Map<string, RawMapInfo>,
+): Match {
   return {
     id: raw.match_id,
     stage: raw.stage,
@@ -106,7 +113,7 @@ export function mapRawMatch(raw: RawMatch, internalTeams: InternalTeamRaw[]): Ma
     team2: mapFaction(raw.teams.faction2, internalTeams),
     score: mapScore(raw),
     winner: mapWinner(raw),
-    maps: mapMaps(raw),
+    maps: mapMaps(raw, mapsInfoMap),
     startedAt: new Date(raw.started_at * 1000).toISOString(),
     finishedAt: new Date(raw.finished_at * 1000).toISOString(),
     faceitUrl: (raw.faceit_url ?? '').replace('{lang}', 'en'),

@@ -1,4 +1,4 @@
-import { getRawMatches, getInternalTeams } from '../utils/data-source';
+import { getRawMatches, getInternalTeams, getMapsInfoMap } from '../utils/data-source';
 import { mapRawMatch, toMatchListItem } from '../utils/mappers';
 import type { Match, MatchListItem, MatchStage, MatchSubStage } from '~~/shared/types';
 
@@ -7,8 +7,9 @@ let cache: Match[] | null = null;
 function loadAll(): Match[] {
   if (cache) return cache;
   const internalTeams = getInternalTeams();
+  const mapsInfoMap = getMapsInfoMap();
   cache = getRawMatches()
-    .map(raw => mapRawMatch(raw, internalTeams))
+    .map(raw => mapRawMatch(raw, internalTeams, mapsInfoMap))
     .sort((a, b) => a.finishedAt.localeCompare(b.finishedAt));
   return cache;
 }
