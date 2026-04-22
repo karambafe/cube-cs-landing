@@ -1,7 +1,8 @@
 {
   "name": "CUBE CS2 Cup",
   "tagline": "Internal CS2 tournament by CUBE",
-  "cover": "/tournament-cover.jpg",
+  "cover_horizontal": "/tournament-cover-horizontal.png",
+  "cover_vertical": "/tournament-cover-vertical.jpg",
   "prizePool": "10 000 000 IDR",
   "date": "2026-04-19",
   "organizers": [

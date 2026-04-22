@@ -21,7 +21,8 @@ export interface Stream {
 export interface TournamentInfo {
   name: string;
   tagline: string;
-  cover: string;
+  cover_horizontal: string;
+  cover_vertical?: string;
   prizePool: string;
   date: string;
   organizers: Organizer[];
