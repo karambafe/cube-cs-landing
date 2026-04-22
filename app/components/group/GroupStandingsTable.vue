@@ -25,7 +25,8 @@ const GROUP_LABEL: Record<string, string> = {
           <th class="text-right px-2 py-2 font-medium w-10">P</th>
           <th class="text-right px-2 py-2 font-medium w-10">W</th>
           <th class="text-right px-2 py-2 font-medium w-10">L</th>
-          <th class="text-right px-2 py-2 font-medium w-20 hidden sm:table-cell">Rounds</th>
+          <th class="text-right px-2 py-2 font-medium w-16 hidden sm:table-cell">Rounds</th>
+          <th class="text-right px-2 py-2 font-medium w-16 hidden sm:table-cell">RD</th>
           <th class="text-right px-5 py-2 font-medium w-12">Pts</th>
         </tr>
       </thead>
@@ -61,14 +62,14 @@ const GROUP_LABEL: Record<string, string> = {
           <td class="px-2 py-3 text-right text-rose-400 tabular-nums">
             {{ row.losses }}
           </td>
-          <td class="px-2 py-3 text-right text-zinc-300 tabular-nums hidden sm:table-cell">
-            <span>{{ row.roundsWon }}:{{ row.roundsLost }}</span>
-            <span
-              class="ml-1 text-xs"
-              :class="row.roundsDiff >= 0 ? 'text-emerald-400' : 'text-rose-400'"
-            >
-              {{ row.roundsDiff >= 0 ? '+' : '' }}{{ row.roundsDiff }}
-            </span>
+          <td class="px-2 py-3 text-right text-zinc-300 tabular-nums hidden sm:table-cell w-16">
+            {{ row.roundsWon }}:{{ row.roundsLost }}
+          </td>
+          <td
+            class="px-2 py-3 text-right tabular-nums hidden sm:table-cell w-16"
+            :class="row.roundsDiff >= 0 ? 'text-emerald-400' : 'text-rose-400'"
+          >
+            {{ row.roundsDiff >= 0 ? '+' : '' }}{{ row.roundsDiff }}
           </td>
           <td class="px-5 py-3 text-right font-bold text-white tabular-nums">
             {{ row.points }}
