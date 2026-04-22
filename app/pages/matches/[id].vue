@@ -38,11 +38,11 @@ useSeoMeta({
 
     <template v-else-if="match">
       <NuxtLink
-        to="/"
+        to="/matches"
         class="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-white transition mb-6"
       >
         <UIcon name="i-lucide-arrow-left" />
-        Back to tournament
+        All matches
       </NuxtLink>
 
       <div class="flex flex-wrap items-center gap-3 mb-4 text-xs text-zinc-500">

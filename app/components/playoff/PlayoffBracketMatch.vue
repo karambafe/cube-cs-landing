@@ -15,7 +15,7 @@ const team2Won = computed(() => props.match?.winner === 'team2');
 <template>
   <div v-if="match">
     <NuxtLink
-      :to="`/match/${match.id}`"
+      :to="`/matches/${match.id}`"
       class="group block rounded-lg border border-white/5 bg-[var(--tournament-surface)] hover:border-primary-500/50 transition overflow-hidden"
     >
       <div

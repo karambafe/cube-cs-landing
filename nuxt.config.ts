@@ -15,7 +15,8 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/': { prerender: true },
-    '/match/**': { prerender: true },
+    '/matches': { prerender: true },
+    '/matches/**': { prerender: true },
     '/team/**': { prerender: true },
     '/player/**': { prerender: true },
   },

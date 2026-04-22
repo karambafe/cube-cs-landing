@@ -42,7 +42,7 @@ const team2ScoreClass = computed(() => {
 
 <template>
   <NuxtLink
-    :to="`/match/${match.id}`"
+    :to="`/matches/${match.id}`"
     class="group block rounded-xl border border-white/5 bg-[var(--tournament-surface)] hover:bg-[var(--tournament-surface-hover)] hover:border-primary-500/40 transition"
   >
     <div class="px-4 py-3 flex items-center gap-4">
