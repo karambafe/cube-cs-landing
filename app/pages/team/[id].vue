@@ -13,6 +13,26 @@ useSeoMeta({
   title: () => (team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Team'),
 });
 
+const teamAvg = computed(() => {
+  const known = team.value?.roster.filter(p => p.faceitElo > 0) ?? [];
+  if (!known.length) return null;
+  return {
+    elo: Math.round(known.reduce((s, p) => s + p.faceitElo, 0) / known.length),
+    skillLevel: Math.round(known.reduce((s, p) => s + p.skillLevel, 0) / known.length),
+  };
+});
+
+const resultBadge = computed(() => {
+  const r = team.value?.result;
+  if (!r) return null;
+  const first = parseInt(r.split('-')[0] ?? '');
+  if (first === 1) return { type: 'trophy' as const, color: 'text-amber-400', label: '1ST' };
+  if (first === 2) return { type: 'trophy' as const, color: 'text-zinc-300', label: '2ND' };
+  if (first === 3) return { type: 'trophy' as const, color: 'text-amber-700', label: '3RD' };
+  const label = r.includes('-') ? `${r}TH` : `${r}TH`;
+  return { type: 'text' as const, color: 'text-zinc-500', label };
+});
+
 const SUB_STAGE_ORDER: MatchSubStage[] = [
   'FINAL',
   'THIRD_PLACE',
@@ -60,16 +80,34 @@ const matchGroups = computed(() => {
 
       <header class="flex flex-col md:flex-row md:items-center gap-6 mb-10">
         <TeamLogo :src="team.avatar" :name="team.name" size="xl" />
-        <div class="flex-1">
+        <div class="flex-1 min-w-0">
           <h1 class="text-3xl md:text-4xl font-bold text-white">
             {{ team.name }}
           </h1>
-          <p class="mt-2 text-sm text-zinc-400">
-            {{ team.roster.length }} players • {{ team.matchesPlayed }} matches •
+          <div class="mt-2 flex items-center gap-2.5 text-sm text-zinc-400 flex-wrap">
+            <template v-if="teamAvg">
+              <span>Team avg</span>
+              <FaceitSkillBadge :level="teamAvg.skillLevel" :size="20" />
+              <span class="tabular-nums text-zinc-300">{{ teamAvg.elo.toLocaleString() }}</span>
+              <span class="text-zinc-600">•</span>
+            </template>
+            <span>{{ team.matchesPlayed }} matches</span>
+            <span class="text-zinc-600">•</span>
             <span class="text-emerald-400">{{ team.wins }}W</span>
-            <span class="mx-1 text-zinc-600">/</span>
+            <span class="text-zinc-600">/</span>
             <span class="text-rose-400">{{ team.losses }}L</span>
-          </p>
+          </div>
+        </div>
+        <div v-if="resultBadge" class="flex items-center gap-2 shrink-0">
+          <UIcon
+            v-if="resultBadge.type === 'trophy'"
+            name="i-lucide-trophy"
+            class="size-6"
+            :class="resultBadge.color"
+          />
+          <span class="text-lg font-bold" :class="resultBadge.color">
+            {{ resultBadge.label }}
+          </span>
         </div>
       </header>
 
