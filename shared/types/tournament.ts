@@ -23,8 +23,7 @@ export interface TournamentInfo {
   tagline: string;
   cover: string;
   prizePool: string;
-  startDate: string;
-  endDate: string;
+  date: string;
   organizers: Organizer[];
   sponsors: Sponsor[];
   streams: Stream[];

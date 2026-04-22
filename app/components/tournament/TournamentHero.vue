@@ -3,9 +3,9 @@ import type { TournamentInfo } from '~~/shared/types';
 
 defineProps<{ info: TournamentInfo }>();
 
-function formatDateRange(start: string, end: string): string {
-  const fmt = new Intl.DateTimeFormat('ru-RU', { day: '2-digit', month: 'long', year: 'numeric' });
-  return `${fmt.format(new Date(start))} — ${fmt.format(new Date(end))}`;
+function formatDate(date: string): string {
+  const fmt = new Intl.DateTimeFormat('en-US', { day: '2-digit', month: 'long', year: 'numeric' });
+  return `${fmt.format(new Date(date))}`;
 }
 </script>
 
@@ -45,7 +45,7 @@ function formatDateRange(start: string, end: string): string {
             </div>
             <div class="flex items-center gap-2 text-zinc-300">
               <UIcon name="i-lucide-calendar" />
-              <span>{{ formatDateRange(info.startDate, info.endDate) }}</span>
+              <span>{{ formatDate(info.date) }}</span>
             </div>
           </div>
         </div>
