@@ -5,9 +5,8 @@ defineProps<{ info: TournamentInfo }>();
 </script>
 
 <template>
-  <section class="w-full bg-gradient-to-br from-violet-950 via-zinc-950 to-zinc-950 relative">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(170,35,233,0.25),transparent_60%)]" />
-    <div class="relative max-w-7xl mx-auto px-6 py-8">
+  <section class="w-full">
+    <div class="max-w-7xl mx-auto px-6 py-8">
       <h1 class="hidden">{{ info.name }}</h1>
 
       <picture>

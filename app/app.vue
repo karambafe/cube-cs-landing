@@ -13,7 +13,7 @@ useHead({
     class: 'dark',
   },
   bodyAttrs: {
-    class: 'bg-zinc-950 text-zinc-100 antialiased',
+    class: 'text-zinc-100 antialiased',
   },
 });
 
@@ -30,7 +30,10 @@ useSeoMeta({
 
 <template>
   <UApp>
-    <div class="min-h-screen flex flex-col bg-zinc-950">
+    <div class="fixed inset-0 bg-gradient-to-br from-violet-950 via-zinc-950 to-zinc-950 -z-10">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(170,35,233,0.25),transparent_60%)]" />
+    </div>
+    <div class="min-h-screen flex flex-col">
       <AppHeader />
 
       <UMain class="flex-1">
