@@ -96,19 +96,13 @@ useSeoMeta({
         <MatchMapsList :maps="match.maps" />
       </section>
 
-      <section class="mt-10">
-        <h3 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">Lineups</h3>
-        <MatchLineups :team1="match.team1" :team2="match.team2" />
-      </section>
-
       <section v-if="stats" class="mt-10">
         <h3 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">Statistics</h3>
         <MatchStats :stats="stats!" :team1="match.team1" :team2="match.team2" :best-of="match.bestOf" />
       </section>
 
-      <div class="mt-10 flex flex-wrap gap-3">
+      <div v-if="match.faceitUrl" class="mt-10 flex flex-wrap gap-3">
         <UButton
-          v-if="match.faceitUrl"
           :to="match.faceitUrl"
           target="_blank"
           icon="i-lucide-external-link"
@@ -116,17 +110,6 @@ useSeoMeta({
           variant="soft"
         >
           Open on FaceIT
-        </UButton>
-        <UButton
-          v-for="(demo, i) in match.demoUrls"
-          :key="demo"
-          :to="demo"
-          target="_blank"
-          icon="i-lucide-download"
-          color="neutral"
-          variant="soft"
-        >
-          Demo #{{ i + 1 }}
         </UButton>
       </div>
     </template>
