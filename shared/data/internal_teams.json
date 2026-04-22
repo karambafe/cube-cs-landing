@@ -3,49 +3,57 @@
     "team_id": "trifik1717",
     "name": "triffik",
     "leader_id": "1aab40af-5f65-4ff3-9b4a-3c82380f19b8",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=trifik1717"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=trifik1717",
+    "result": "7-8"
   },
   {
     "team_id": "cpakilla",
     "name": "cpakilla",
     "leader_id": "b6f3817a-6df9-43eb-8fa4-b6fe79bfa2e8",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=cpakilla"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=cpakilla",
+    "result": "5-6"
   },
   {
     "team_id": "melon",
     "name": "melon water",
     "leader_id": "b8946dcc-6832-4dea-acb7-91f459bfe419",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=melon"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=melon",
+    "result": "4"
   },
 
   {
     "team_id": "rufire",
     "name": "RuFire",
     "leader_id": "1c17743e-f7f6-4c02-9d2f-7c94ade5ea4d",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=rufire"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=rufire",
+    "result": "1"
   },
   {
     "team_id": "top6",
     "name": "top6",
     "leader_id": "d7266322-84f3-4975-901d-e2784341cac8",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=top6"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=top6",
+    "result": "2"
   },
   {
     "team_id": "maxim",
     "name": "maxim",
     "leader_id": "7eddbff9-7ad9-4338-917c-202486757f42",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=maxim"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=maxim",
+    "result": "3"
   },
   {
     "team_id": "pma",
     "name": "pma",
     "leader_id": "d2935c4c-f301-42ec-9061-4ce857611235",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=pma"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=pma",
+    "result": "5-6"
   },
   {
     "team_id": "tikivitus",
     "name": "tikivitus",
     "leader_id": "a06027e6-65b9-4a35-90e3-d74b06ddaee3",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=tikivitus"
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=tikivitus",
+    "result": "7-8"
   }
 ]
