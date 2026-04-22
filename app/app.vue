@@ -25,9 +25,6 @@ useSeoMeta({
   description,
   ogTitle: title,
   ogDescription: description,
-  ogImage: '/cube-cover.jpg',
-  twitterCard: 'summary_large_image',
-  twitterImage: '/cube-cover.jpg',
 });
 </script>
 
