@@ -23,7 +23,7 @@ const color = computed(() => LEVEL_COLORS[props.level] ?? '#626262');
 const circumference = computed(() => 2 * Math.PI * r.value);
 const arcLength = computed(() => circumference.value * 0.75);
 const gapLength = computed(() => circumference.value * 0.25);
-const fontSize = computed(() => (sz.value * 8) / 26);
+const fontSize = computed(() => (sz.value * 8) / 20);
 </script>
 
 <template>
