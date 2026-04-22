@@ -5,7 +5,7 @@ defineProps<{ bracket: PlayoffBracket }>();
 </script>
 
 <template>
-  <section id="playoffs" class="max-w-7xl mx-auto px-6 py-20">
+  <section id="playoffs" class="max-w-7xl mx-auto px-6 py-10 md:py-14">
     <header class="mb-10">
       <p class="text-xs uppercase tracking-[0.3em] text-primary-400 mb-2">Stage 2</p>
       <h2 class="text-3xl md:text-4xl font-bold text-white">Playoffs</h2>

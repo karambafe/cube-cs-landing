@@ -5,14 +5,9 @@ const route = useRoute();
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
-    label: 'Groups',
-    to: '/#groups',
-    active: route.fullPath.includes('#groups'),
-  },
-  {
-    label: 'Playoffs',
-    to: '/#playoffs',
-    active: route.fullPath.includes('#playoffs'),
+    label: 'Overview',
+    to: '/#overview',
+    active: route.fullPath.includes('#overview'),
   },
   {
     label: 'Matches',
@@ -22,7 +17,7 @@ const items = computed<NavigationMenuItem[]>(() => [
   {
     label: 'Teams',
     to: '/#teams',
-    active: route.fullPath.includes('#teams'),
+    active: route.fullPath.includes('#teams') || route.path.startsWith('/team'),
   },
 ]);
 </script>
