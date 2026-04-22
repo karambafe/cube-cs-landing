@@ -1,5 +1,5 @@
-import { getPlayoffBracket } from '../repositories/playoffs.repo'
+import { getPlayoffBracket } from '../repositories/playoffs.repo';
 
 export default defineEventHandler(() => {
-  return getPlayoffBracket()
-})
+  return getPlayoffBracket();
+});

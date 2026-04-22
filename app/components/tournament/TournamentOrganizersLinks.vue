@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { Organizer } from '~~/shared/types'
+import type { Organizer } from '~~/shared/types';
 
-defineProps<{ organizers: Organizer[] }>()
+defineProps<{ organizers: Organizer[] }>();
 </script>
 
 <template>
@@ -18,12 +18,9 @@ defineProps<{ organizers: Organizer[] }>()
         :src="org.avatar"
         :alt="org.name"
         class="size-6 rounded-full object-cover"
-      >
-      <span>{{ org.name }}</span>
-      <UIcon
-        name="i-lucide-external-link"
-        class="text-zinc-400 size-4"
       />
+      <span>{{ org.name }}</span>
+      <UIcon name="i-lucide-external-link" class="text-zinc-400 size-4" />
     </NuxtLink>
   </div>
 </template>

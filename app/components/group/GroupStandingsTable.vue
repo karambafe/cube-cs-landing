@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import type { GroupTable } from '~~/shared/types'
+import type { GroupTable } from '~~/shared/types';
 
-defineProps<{ group: GroupTable }>()
+defineProps<{ group: GroupTable }>();
 
 const GROUP_LABEL: Record<string, string> = {
   GROUP_A: 'Group A',
-  GROUP_B: 'Group B'
-}
+  GROUP_B: 'Group B',
+};
 </script>
 
 <template>
@@ -15,34 +15,18 @@ const GROUP_LABEL: Record<string, string> = {
       <h3 class="font-semibold text-white">
         {{ GROUP_LABEL[group.id] ?? group.id }}
       </h3>
-      <span class="text-[10px] uppercase tracking-widest text-zinc-500">
-        Top 2 → playoffs
-      </span>
+      <span class="text-[10px] uppercase tracking-widest text-zinc-500"> Top 2 → playoffs </span>
     </header>
     <table class="w-full text-sm">
       <thead>
         <tr class="text-[11px] uppercase tracking-wider text-zinc-500">
-          <th class="text-left px-5 py-2 font-medium">
-            #
-          </th>
-          <th class="text-left px-2 py-2 font-medium w-full">
-            Team
-          </th>
-          <th class="text-right px-2 py-2 font-medium w-10">
-            P
-          </th>
-          <th class="text-right px-2 py-2 font-medium w-10">
-            W
-          </th>
-          <th class="text-right px-2 py-2 font-medium w-10">
-            L
-          </th>
-          <th class="text-right px-2 py-2 font-medium w-20 hidden sm:table-cell">
-            Rounds
-          </th>
-          <th class="text-right px-5 py-2 font-medium w-12">
-            Pts
-          </th>
+          <th class="text-left px-5 py-2 font-medium">#</th>
+          <th class="text-left px-2 py-2 font-medium w-full">Team</th>
+          <th class="text-right px-2 py-2 font-medium w-10">P</th>
+          <th class="text-right px-2 py-2 font-medium w-10">W</th>
+          <th class="text-right px-2 py-2 font-medium w-10">L</th>
+          <th class="text-right px-2 py-2 font-medium w-20 hidden sm:table-cell">Rounds</th>
+          <th class="text-right px-5 py-2 font-medium w-12">Pts</th>
         </tr>
       </thead>
       <tbody>
@@ -54,14 +38,8 @@ const GROUP_LABEL: Record<string, string> = {
         >
           <td class="px-5 py-3 text-zinc-400">
             <div class="flex items-center gap-2">
-              <span
-                v-if="row.qualified"
-                class="size-1.5 rounded-full bg-emerald-400"
-              />
-              <span
-                v-else
-                class="size-1.5 rounded-full bg-zinc-700"
-              />
+              <span v-if="row.qualified" class="size-1.5 rounded-full bg-emerald-400" />
+              <span v-else class="size-1.5 rounded-full bg-zinc-700" />
               {{ row.rank }}
             </div>
           </td>
@@ -70,11 +48,7 @@ const GROUP_LABEL: Record<string, string> = {
               :to="`/team/${row.teamId}`"
               class="flex items-center gap-3 hover:text-primary-300 transition"
             >
-              <TeamLogo
-                :src="row.team.avatar"
-                :name="row.team.name"
-                size="sm"
-              />
+              <TeamLogo :src="row.team.avatar" :name="row.team.name" size="sm" />
               <span class="font-medium text-white">{{ row.team.name }}</span>
             </NuxtLink>
           </td>

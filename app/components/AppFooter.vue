@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const year = new Date().getFullYear()
+const year = new Date().getFullYear();
 </script>
 
 <template>
@@ -10,9 +10,7 @@ const year = new Date().getFullYear()
       </p>
     </template>
     <template #right>
-      <span class="text-xs text-zinc-500">
-        Powered by FaceIT Data API
-      </span>
+      <span class="text-xs text-zinc-500"> Powered by FaceIT Data API </span>
     </template>
   </UFooter>
 </template>

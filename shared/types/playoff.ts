@@ -1,7 +1,7 @@
-import type { Match } from './match'
+import type { Match } from './match';
 
 export interface PlayoffBracket {
-  semiFinals: Match[]
-  thirdPlace: Match | null
-  final: Match | null
+  semiFinals: Match[];
+  thirdPlace: Match | null;
+  final: Match | null;
 }

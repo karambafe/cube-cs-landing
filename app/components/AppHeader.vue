@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const links = [
-  { label: "Groups", to: "/#groups" },
-  { label: "Playoffs", to: "/#playoffs" },
-  { label: "Teams", to: "/#teams" },
+  { label: 'Groups', to: '/#groups' },
+  { label: 'Playoffs', to: '/#playoffs' },
+  { label: 'Teams', to: '/#teams' },
 ];
 </script>
 
@@ -15,9 +15,7 @@ const links = [
     <template #left>
       <NuxtLink to="/" class="flex items-center gap-3 font-semibold text-white">
         <img src="/cube-logo.jpg" alt="CUBE" class="size-8 rounded-md" />
-        <span class="tracking-wide"
-          >CUBE <span class="text-primary-400">CS2</span> Cup</span
-        >
+        <span class="tracking-wide">CUBE <span class="text-primary-400">CS2</span> Cup</span>
       </NuxtLink>
     </template>
 

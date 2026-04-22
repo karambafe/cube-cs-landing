@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import type { Stream } from '~~/shared/types'
+import type { Stream } from '~~/shared/types';
 
-defineProps<{ streams: Stream[] }>()
+defineProps<{ streams: Stream[] }>();
 
 const icons: Record<string, string> = {
   twitch: 'i-simple-icons-twitch',
   youtube: 'i-simple-icons-youtube',
   kick: 'i-simple-icons-kick',
   vk: 'i-simple-icons-vk',
-  other: 'i-lucide-video'
-}
+  other: 'i-lucide-video',
+};
 </script>
 
 <template>

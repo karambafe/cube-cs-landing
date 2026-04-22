@@ -1,46 +1,51 @@
 <script setup lang="ts">
-import type { Team, MatchListItem, MatchSubStage } from '~~/shared/types'
+import type { Team, MatchListItem, MatchSubStage } from '~~/shared/types';
 
-const route = useRoute()
-const teamId = computed(() => String(route.params.id))
+const route = useRoute();
+const teamId = computed(() => String(route.params.id));
 
-const { data: team, error } = await useFetch<Team>(() => `/api/teams/${teamId.value}`)
+const { data: team, error } = await useFetch<Team>(() => `/api/teams/${teamId.value}`);
 const { data: matches } = await useFetch<MatchListItem[]>('/api/matches', {
-  query: computed(() => ({ team_id: teamId.value }))
-})
+  query: computed(() => ({ team_id: teamId.value })),
+});
 
 useSeoMeta({
-  title: () => team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Team'
-})
+  title: () => (team.value ? `${team.value.name} — CUBE CS2 Cup` : 'Team'),
+});
 
-const SUB_STAGE_ORDER: MatchSubStage[] = ['FINAL', 'THIRD_PLACE', 'SEMI_FINAL', 'GROUP_B', 'GROUP_A']
+const SUB_STAGE_ORDER: MatchSubStage[] = [
+  'FINAL',
+  'THIRD_PLACE',
+  'SEMI_FINAL',
+  'GROUP_B',
+  'GROUP_A',
+];
 const SUB_STAGE_LABEL: Record<MatchSubStage, string> = {
   GROUP_A: 'Group A',
   GROUP_B: 'Group B',
   SEMI_FINAL: 'Semifinal',
   THIRD_PLACE: '3rd Place',
-  FINAL: 'Final'
-}
+  FINAL: 'Final',
+};
 
 const matchGroups = computed(() => {
-  if (!matches.value?.length) return []
-  const grouped = new Map<MatchSubStage, MatchListItem[]>()
+  if (!matches.value?.length) return [];
+  const grouped = new Map<MatchSubStage, MatchListItem[]>();
   for (const m of matches.value) {
-    if (!grouped.has(m.subStage)) grouped.set(m.subStage, [])
-    grouped.get(m.subStage)!.push(m)
+    if (!grouped.has(m.subStage)) grouped.set(m.subStage, []);
+    grouped.get(m.subStage)!.push(m);
   }
-  return SUB_STAGE_ORDER
-    .filter(s => grouped.has(s))
-    .map(s => ({ subStage: s, label: SUB_STAGE_LABEL[s], matches: grouped.get(s)! }))
-})
+  return SUB_STAGE_ORDER.filter(s => grouped.has(s)).map(s => ({
+    subStage: s,
+    label: SUB_STAGE_LABEL[s],
+    matches: grouped.get(s)!,
+  }));
+});
 </script>
 
 <template>
   <div class="max-w-5xl mx-auto px-6 py-12">
-    <div
-      v-if="error"
-      class="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-rose-200"
-    >
+    <div v-if="error" class="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-rose-200">
       Team not found.
     </div>
 
@@ -54,11 +59,7 @@ const matchGroups = computed(() => {
       </NuxtLink>
 
       <header class="flex flex-col md:flex-row md:items-center gap-6 mb-10">
-        <TeamLogo
-          :src="team.avatar"
-          :name="team.name"
-          size="xl"
-        />
+        <TeamLogo :src="team.avatar" :name="team.name" size="xl" />
         <div class="flex-1">
           <h1 class="text-3xl md:text-4xl font-bold text-white">
             {{ team.name }}
@@ -73,24 +74,14 @@ const matchGroups = computed(() => {
       </header>
 
       <section class="mb-10">
-        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">
-          Roster
-        </h2>
-        <TeamRoster
-          :roster="team.roster"
-          :leader-id="team.leaderId"
-        />
+        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-3">Roster</h2>
+        <TeamRoster :roster="team.roster" :leader-id="team.leaderId" />
       </section>
 
       <section v-if="matchGroups.length">
-        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-4">
-          Matches
-        </h2>
+        <h2 class="text-sm uppercase tracking-widest text-zinc-500 mb-4">Matches</h2>
         <div class="space-y-6">
-          <div
-            v-for="group in matchGroups"
-            :key="group.subStage"
-          >
+          <div v-for="group in matchGroups" :key="group.subStage">
             <h3 class="text-xs uppercase tracking-widest text-zinc-600 mb-2">
               {{ group.label }}
             </h3>

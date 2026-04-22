@@ -1,43 +1,43 @@
 <script setup lang="ts">
-import type { MatchListItem } from '~~/shared/types'
+import type { MatchListItem } from '~~/shared/types';
 
 interface Props {
-  match: MatchListItem
-  variant?: 'list' | 'compact'
-  perspectiveTeamId?: string
+  match: MatchListItem;
+  variant?: 'list' | 'compact';
+  perspectiveTeamId?: string;
 }
 
 const props = withDefaults(defineProps<Props>(), {
-  variant: 'list'
-})
+  variant: 'list',
+});
 
-const team1Won = computed(() => props.match.winner === 'team1')
-const team2Won = computed(() => props.match.winner === 'team2')
-const hasResult = computed(() => props.match.status === 'FINISHED' && props.match.winner)
+const team1Won = computed(() => props.match.winner === 'team1');
+const team2Won = computed(() => props.match.winner === 'team2');
+const hasResult = computed(() => props.match.status === 'FINISHED' && props.match.winner);
 
 const perspectiveSide = computed(() => {
-  if (!props.perspectiveTeamId) return null
-  return props.match.team1.internalTeamId === props.perspectiveTeamId ? 'team1' : 'team2'
-})
+  if (!props.perspectiveTeamId) return null;
+  return props.match.team1.internalTeamId === props.perspectiveTeamId ? 'team1' : 'team2';
+});
 
 const perspectiveWon = computed(() => {
-  if (!perspectiveSide.value || !hasResult.value) return null
-  return props.match.winner === perspectiveSide.value
-})
+  if (!perspectiveSide.value || !hasResult.value) return null;
+  return props.match.winner === perspectiveSide.value;
+});
 
 const team1ScoreClass = computed(() => {
   if (perspectiveWon.value === false) {
-    return perspectiveSide.value === 'team1' ? 'text-rose-400 font-bold' : 'text-zinc-500'
+    return perspectiveSide.value === 'team1' ? 'text-rose-400 font-bold' : 'text-zinc-500';
   }
-  return team1Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500'
-})
+  return team1Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500';
+});
 
 const team2ScoreClass = computed(() => {
   if (perspectiveWon.value === false) {
-    return perspectiveSide.value === 'team2' ? 'text-rose-400 font-bold' : 'text-zinc-500'
+    return perspectiveSide.value === 'team2' ? 'text-rose-400 font-bold' : 'text-zinc-500';
   }
-  return team2Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500'
-})
+  return team2Won.value ? 'text-emerald-400 font-bold' : 'text-zinc-500';
+});
 </script>
 
 <template>
@@ -48,11 +48,7 @@ const team2ScoreClass = computed(() => {
     <div class="px-4 py-3 flex items-center gap-4">
       <div class="flex-1 min-w-0 space-y-2">
         <div class="flex items-center gap-3">
-          <TeamLogo
-            :src="match.team1.avatar"
-            :name="match.team1.name"
-            size="sm"
-          />
+          <TeamLogo :src="match.team1.avatar" :name="match.team1.name" size="sm" />
           <span
             class="truncate text-sm font-medium"
             :class="team1Won ? 'text-white' : 'text-zinc-400'"
@@ -68,11 +64,7 @@ const team2ScoreClass = computed(() => {
           </span>
         </div>
         <div class="flex items-center gap-3">
-          <TeamLogo
-            :src="match.team2.avatar"
-            :name="match.team2.name"
-            size="sm"
-          />
+          <TeamLogo :src="match.team2.avatar" :name="match.team2.name" size="sm" />
           <span
             class="truncate text-sm font-medium"
             :class="team2Won ? 'text-white' : 'text-zinc-400'"

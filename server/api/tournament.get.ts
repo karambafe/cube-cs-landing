@@ -1,5 +1,5 @@
-import { getTournament } from '../repositories/tournament.repo'
+import { getTournament } from '../repositories/tournament.repo';
 
 export default defineEventHandler(() => {
-  return getTournament()
-})
+  return getTournament();
+});

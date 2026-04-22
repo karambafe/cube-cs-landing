@@ -1,4 +1,4 @@
-import { formatMapName } from './maps'
+import { formatMapName } from './maps';
 import type {
   Match,
   MatchTeam,
@@ -6,11 +6,11 @@ import type {
   MapResult,
   Player,
   InternalTeamRaw,
-  TeamSide
-} from '~~/shared/types'
-import type { RawFaction, RawMatch, RawPlayer } from '~~/shared/types/raw-faceit'
+  TeamSide,
+} from '~~/shared/types';
+import type { RawFaction, RawMatch, RawPlayer } from '~~/shared/types/raw-faceit';
 
-const TEAM_AVATAR_FALLBACK = '/teams/fallback.svg'
+const TEAM_AVATAR_FALLBACK = '/teams/fallback.svg';
 
 function mapRawPlayer(raw: RawPlayer, internalTeamId: string): Player {
   return {
@@ -21,73 +21,78 @@ function mapRawPlayer(raw: RawPlayer, internalTeamId: string): Player {
     gamePlayerName: raw.game_player_name,
     skillLevel: raw.game_skill_level,
     faceitElo: 0,
-    internalTeamId
-  }
+    internalTeamId,
+  };
 }
 
-function resolveTeamName(internalTeamId: string, internalTeams: InternalTeamRaw[], fallback: string): string {
-  const team = internalTeams.find(t => t.team_id === internalTeamId)
-  return team?.name ?? fallback
+function resolveTeamName(
+  internalTeamId: string,
+  internalTeams: InternalTeamRaw[],
+  fallback: string,
+): string {
+  const team = internalTeams.find(t => t.team_id === internalTeamId);
+  return team?.name ?? fallback;
 }
 
 function mapFaction(faction: RawFaction, internalTeams: InternalTeamRaw[]): MatchTeam {
-  const roster = faction.roster.map(p => mapRawPlayer(p, faction.internal_team_id))
-  const internalTeam = internalTeams.find(t => t.team_id === faction.internal_team_id)
-  const leaderId = internalTeam?.leader_id
-  const leaderPlayer = leaderId ? roster.find(p => p.id === leaderId) : undefined
-  const avatar = internalTeam?.avatar_url
-    || leaderPlayer?.avatar
-    || roster.find(p => !!p.avatar)?.avatar
-    || faction.avatar
-    || TEAM_AVATAR_FALLBACK
+  const roster = faction.roster.map(p => mapRawPlayer(p, faction.internal_team_id));
+  const internalTeam = internalTeams.find(t => t.team_id === faction.internal_team_id);
+  const leaderId = internalTeam?.leader_id;
+  const leaderPlayer = leaderId ? roster.find(p => p.id === leaderId) : undefined;
+  const avatar =
+    internalTeam?.avatar_url ||
+    leaderPlayer?.avatar ||
+    roster.find(p => !!p.avatar)?.avatar ||
+    faction.avatar ||
+    TEAM_AVATAR_FALLBACK;
 
   return {
     internalTeamId: faction.internal_team_id,
     factionId: faction.faction_id,
     name: resolveTeamName(faction.internal_team_id, internalTeams, faction.name),
     avatar,
-    roster
-  }
+    roster,
+  };
 }
 
 function mapMaps(raw: RawMatch): MapResult[] {
-  const picks = raw.voting?.map?.pick ?? []
+  const picks = raw.voting?.map?.pick ?? [];
   return raw.detailed_results.map((detail, i) => {
-    const mapId = picks[i] ?? 'unknown'
-    const team1Score = detail.factions.faction1.score
-    const team2Score = detail.factions.faction2.score
-    const winner: TeamSide = detail.winner === 'faction1' ? 'team1' : 'team2'
+    const mapId = picks[i] ?? 'unknown';
+    const team1Score = detail.factions.faction1.score;
+    const team2Score = detail.factions.faction2.score;
+    const winner: TeamSide = detail.winner === 'faction1' ? 'team1' : 'team2';
     return {
       map: mapId,
       mapName: formatMapName(mapId),
       team1Score,
       team2Score,
       winner,
-      pickedBy: null
-    }
-  })
+      pickedBy: null,
+    };
+  });
 }
 
 function mapWinner(raw: RawMatch): TeamSide | null {
-  if (raw.results.winner === 'faction1') return 'team1'
-  if (raw.results.winner === 'faction2') return 'team2'
-  return null
+  if (raw.results.winner === 'faction1') return 'team1';
+  if (raw.results.winner === 'faction2') return 'team2';
+  return null;
 }
 
-function mapScore(raw: RawMatch): { team1: number, team2: number } {
+function mapScore(raw: RawMatch): { team1: number; team2: number } {
   if (raw.best_of === 1) {
     return {
       team1: raw.results.score.faction1 ?? 0,
-      team2: raw.results.score.faction2 ?? 0
-    }
+      team2: raw.results.score.faction2 ?? 0,
+    };
   }
-  let team1 = 0
-  let team2 = 0
+  let team1 = 0;
+  let team2 = 0;
   for (const d of raw.detailed_results) {
-    if (d.winner === 'faction1') team1 += 1
-    else if (d.winner === 'faction2') team2 += 1
+    if (d.winner === 'faction1') team1 += 1;
+    else if (d.winner === 'faction2') team2 += 1;
   }
-  return { team1, team2 }
+  return { team1, team2 };
 }
 
 export function mapRawMatch(raw: RawMatch, internalTeams: InternalTeamRaw[]): Match {
@@ -105,8 +110,8 @@ export function mapRawMatch(raw: RawMatch, internalTeams: InternalTeamRaw[]): Ma
     startedAt: new Date(raw.started_at * 1000).toISOString(),
     finishedAt: new Date(raw.finished_at * 1000).toISOString(),
     faceitUrl: (raw.faceit_url ?? '').replace('{lang}', 'en'),
-    demoUrls: raw.demo_url ?? []
-  }
+    demoUrls: raw.demo_url ?? [],
+  };
 }
 
 export function toMatchListItem(match: Match): MatchListItem {
@@ -119,15 +124,15 @@ export function toMatchListItem(match: Match): MatchListItem {
     team1: {
       internalTeamId: match.team1.internalTeamId,
       name: match.team1.name,
-      avatar: match.team1.avatar
+      avatar: match.team1.avatar,
     },
     team2: {
       internalTeamId: match.team2.internalTeamId,
       name: match.team2.name,
-      avatar: match.team2.avatar
+      avatar: match.team2.avatar,
     },
     score: match.score,
     winner: match.winner,
-    finishedAt: match.finishedAt
-  }
+    finishedAt: match.finishedAt,
+  };
 }

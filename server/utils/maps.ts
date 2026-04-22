@@ -7,9 +7,9 @@ const MAP_NAMES: Record<string, string> = {
   de_vertigo: 'Vertigo',
   de_ancient: 'Ancient',
   de_anubis: 'Anubis',
-  de_train: 'Train'
-}
+  de_train: 'Train',
+};
 
 export function formatMapName(raw: string): string {
-  return MAP_NAMES[raw] ?? raw.replace(/^de_/, '').replace(/^\w/, c => c.toUpperCase())
+  return MAP_NAMES[raw] ?? raw.replace(/^de_/, '').replace(/^\w/, c => c.toUpperCase());
 }

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { MapResult } from '~~/shared/types'
+import type { MapResult } from '~~/shared/types';
 
-defineProps<{ maps: MapResult[] }>()
+defineProps<{ maps: MapResult[] }>();
 </script>
 
 <template>
@@ -23,11 +23,15 @@ defineProps<{ maps: MapResult[] }>()
         </p>
       </div>
       <div class="flex items-center gap-4 font-mono tabular-nums">
-        <span :class="map.winner === 'team1' ? 'text-emerald-400 font-bold text-lg' : 'text-zinc-500'">
+        <span
+          :class="map.winner === 'team1' ? 'text-emerald-400 font-bold text-lg' : 'text-zinc-500'"
+        >
           {{ map.team1Score }}
         </span>
         <span class="text-zinc-700">:</span>
-        <span :class="map.winner === 'team2' ? 'text-emerald-400 font-bold text-lg' : 'text-zinc-500'">
+        <span
+          :class="map.winner === 'team2' ? 'text-emerald-400 font-bold text-lg' : 'text-zinc-500'"
+        >
           {{ map.team2Score }}
         </span>
       </div>

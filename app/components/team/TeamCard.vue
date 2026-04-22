@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { Team } from '~~/shared/types'
+import type { Team } from '~~/shared/types';
 
-defineProps<{ team: Team }>()
+defineProps<{ team: Team }>();
 </script>
 
 <template>
@@ -10,18 +10,12 @@ defineProps<{ team: Team }>()
     class="group rounded-2xl border border-white/5 bg-[var(--tournament-surface)] hover:border-primary-500/40 hover:bg-[var(--tournament-surface-hover)] transition p-5 flex flex-col gap-4"
   >
     <div class="flex items-center gap-4">
-      <TeamLogo
-        :src="team.avatar"
-        :name="team.name"
-        size="lg"
-      />
+      <TeamLogo :src="team.avatar" :name="team.name" size="lg" />
       <div class="min-w-0">
         <h3 class="font-semibold text-white truncate">
           {{ team.name }}
         </h3>
-        <p class="text-xs text-zinc-500 mt-0.5">
-          Roster: {{ team.roster.length }} players
-        </p>
+        <p class="text-xs text-zinc-500 mt-0.5">Roster: {{ team.roster.length }} players</p>
       </div>
     </div>
 
@@ -39,7 +33,9 @@ defineProps<{ team: Team }>()
       </li>
     </ul>
 
-    <div class="flex items-center justify-between text-xs text-zinc-400 pt-3 border-t border-white/5">
+    <div
+      class="flex items-center justify-between text-xs text-zinc-400 pt-3 border-t border-white/5"
+    >
       <span>{{ team.matchesPlayed }} matches</span>
       <span>
         <span class="text-emerald-400">{{ team.wins }}W</span>

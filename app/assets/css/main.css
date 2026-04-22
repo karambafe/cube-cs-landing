@@ -1,28 +1,28 @@
-@import "tailwindcss";
-@import "@nuxt/ui";
+@import 'tailwindcss';
+@import '@nuxt/ui';
 
 @theme static {
   --font-sans: 'Public Sans', sans-serif;
 
-  --color-violet-50: #FAF5FF;
-  --color-violet-100: #F3E7FE;
-  --color-violet-200: #E9D1FD;
-  --color-violet-300: #D6AAFB;
-  --color-violet-400: #BD79F6;
-  --color-violet-500: #A148EE;
-  --color-violet-600: #9D2BDE;
-  --color-violet-700: #7E1EBF;
-  --color-violet-800: #671D99;
-  --color-violet-900: #531C7C;
+  --color-violet-50: #faf5ff;
+  --color-violet-100: #f3e7fe;
+  --color-violet-200: #e9d1fd;
+  --color-violet-300: #d6aafb;
+  --color-violet-400: #bd79f6;
+  --color-violet-500: #a148ee;
+  --color-violet-600: #9d2bde;
+  --color-violet-700: #7e1ebf;
+  --color-violet-800: #671d99;
+  --color-violet-900: #531c7c;
   --color-violet-950: #370756;
 }
 
 :root {
-  --tournament-surface: #17171C;
-  --tournament-surface-hover: #1F1F26;
+  --tournament-surface: #17171c;
+  --tournament-surface-hover: #1f1f26;
   --tournament-border: rgba(255, 255, 255, 0.06);
-  --tournament-win: #10B981;
-  --tournament-loss: #F43F5E;
+  --tournament-win: #10b981;
+  --tournament-loss: #f43f5e;
 }
 
 html.dark {

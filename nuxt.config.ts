@@ -1,26 +1,23 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: [
-    '@nuxt/eslint',
-    '@nuxt/ui'
-  ],
+  modules: ['@nuxt/eslint', '@nuxt/ui'],
 
   devtools: {
-    enabled: true
+    enabled: true,
   },
 
   css: ['~/assets/css/main.css'],
 
   colorMode: {
     preference: 'dark',
-    fallback: 'dark'
+    fallback: 'dark',
   },
 
   routeRules: {
     '/': { prerender: true },
     '/match/**': { prerender: true },
     '/team/**': { prerender: true },
-    '/player/**': { prerender: true }
+    '/player/**': { prerender: true },
   },
 
   compatibilityDate: '2025-01-15',
@@ -28,16 +25,16 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      failOnError: false
-    }
+      failOnError: false,
+    },
   },
 
   eslint: {
     config: {
       stylistic: {
         commaDangle: 'never',
-        braceStyle: '1tbs'
-      }
-    }
-  }
-})
+        braceStyle: '1tbs',
+      },
+    },
+  },
+});
