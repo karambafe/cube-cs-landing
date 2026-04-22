@@ -1,7 +1,13 @@
 <script setup lang="ts">
 useHead({
   meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
-  link: [{ rel: 'icon', href: '/favicon.ico' }],
+  link: [
+    { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+    { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+    { rel: 'icon', href: '/favicon-96x96.png', type: 'image/png', sizes: '96x96' },
+    { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+    { rel: 'manifest', href: '/site.webmanifest' },
+  ],
   htmlAttrs: {
     lang: 'en',
     class: 'dark',
@@ -19,7 +25,9 @@ useSeoMeta({
   description,
   ogTitle: title,
   ogDescription: description,
+  ogImage: '/cube-cover.jpg',
   twitterCard: 'summary_large_image',
+  twitterImage: '/cube-cover.jpg',
 });
 </script>
 
