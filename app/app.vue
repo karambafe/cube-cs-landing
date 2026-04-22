@@ -18,7 +18,8 @@ useHead({
 });
 
 const title = 'CUBE CS2 Cup — The Biggest CS2 Offline Tournament in Bali';
-const description = 'CUBE CS2 Cup: the biggest CS2 offline tournament in Bali. 40 players, 10 000 000 IDR prize pool. Groups, playoffs, teams and match results.';
+const description =
+  'CUBE CS2 Cup: the biggest CS2 offline tournament in Bali. 40 players, 10 000 000 IDR prize pool. Groups, playoffs, teams and match results.';
 
 useSeoMeta({
   title,
@@ -30,8 +31,10 @@ useSeoMeta({
 
 <template>
   <UApp>
-    <div class="fixed inset-0 bg-gradient-to-br from-violet-950 via-zinc-950 to-zinc-950 -z-10">
-      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(170,35,233,0.25),transparent_60%)]" />
+    <div class="fixed inset-0 bg-gradient-to-br from-violet-950/60 via-zinc-950 to-zinc-950 -z-10">
+      <div
+        class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(170,35,233,0.10),transparent_55%)]"
+      />
     </div>
     <div class="min-h-screen flex flex-col">
       <AppHeader />

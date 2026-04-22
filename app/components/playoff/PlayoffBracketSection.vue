@@ -7,7 +7,16 @@ defineProps<{ bracket: PlayoffBracket }>();
 <template>
   <section id="playoffs" class="max-w-7xl mx-auto px-6 py-10 md:py-14">
     <header class="mb-10">
-      <p class="text-sm uppercase text-primary-400 mb-2" style="font-family: 'TT Squares Condensed', sans-serif; font-weight: 700; letter-spacing: 0.2em;">Stage 2</p>
+      <p
+        class="text-sm uppercase text-primary-400 mb-2"
+        style="
+          font-family: 'TT Squares Condensed', sans-serif;
+          font-weight: 700;
+          letter-spacing: 0.2em;
+        "
+      >
+        Stage 2
+      </p>
       <h2 class="text-3xl md:text-4xl font-bold text-white">Playoffs</h2>
       <p class="mt-2 text-sm text-zinc-500">Single elimination, all matches are BO3.</p>
     </header>
