@@ -22,14 +22,16 @@ defineProps<{ team1: MatchTeam; team2: MatchTeam }>();
       </NuxtLink>
       <ul class="space-y-2">
         <li v-for="p in team.roster" :key="p.id">
-          <NuxtLink
-            :to="`/player/${p.id}`"
+          <a
+            :href="`https://www.faceit.com/en/players/${p.nickname}`"
+            target="_blank"
+            rel="noopener noreferrer"
             class="flex items-center gap-3 rounded-lg px-2 py-2 hover:bg-white/5 transition"
           >
             <PlayerAvatar :src="p.avatar" :nickname="p.nickname" size="sm" />
             <span class="text-sm text-white">{{ p.nickname }}</span>
             <span class="ml-auto text-[11px] text-zinc-500"> Lvl {{ p.skillLevel }} </span>
-          </NuxtLink>
+          </a>
         </li>
       </ul>
     </div>
